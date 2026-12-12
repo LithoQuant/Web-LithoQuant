@@ -3,696 +3,851 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LithoQuant: well log interpretation, from petrophysics to geomechanics</title>
     <meta
       name="description"
-      content="LithoQuant - professional petrophysical analysis software. From LAS to decision in minutes: multi-track visualization, 15+ audited calculation methods, geomechanics, and live drilling feed."
+      content="LithoQuant is a desktop application that takes a well from raw logs to an interpreted result: petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent that confirms every value with you."
     />
-    <meta name="theme-color" content="#f5f7f4" />
-    <meta property="og:title" content="LithoQuant - From LAS to decision in minutes" />
+    <meta name="theme-color" content="#ffffff" />
+    <meta property="og:title" content="LithoQuant" />
     <meta
       property="og:description"
-      content="Professional petrophysical analysis software built at ITS Geophysical Engineering. 687 tests, SHA-256 audit trail, Windows / macOS / Linux."
+      content="From raw logs to a decision, in one window. Petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent."
     />
     <meta property="og:type" content="website" />
-    <title>LithoQuant - Petrophysical Analysis Software | From LAS to Decision in Minutes</title>
+    <meta property="og:image" content="assets/images/app/hero.jpg" />
     <link rel="icon" type="image/svg+xml" href="assets/images/branding/icons.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/style.css?v=20261027-ui2" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="assets/css/site.css?v=20261212" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "LithoQuant",
+        "softwareVersion": "2.2.3",
         "applicationCategory": "Scientific Software",
         "operatingSystem": "Windows, macOS, Linux",
-        "description": "Educational and commercial petrophysical analysis software for well log data.",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "description": "Free 30-day trial" }
+        "description": "Desktop application for well log interpretation: petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent."
       }
     </script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar" aria-label="Main navigation">
-      <div class="container">
-        <div class="nav-wrapper">
-          <a class="logo" href="index.html" aria-label="LithoQuant home">
-            <img class="logo-badge" src="assets/images/branding/icons.svg" alt="" />
-            <span>
-              <span class="logo-word">Litho<b>Quant</b></span>
-              <span class="logo-tag">Petrophysics · Quantified</span>
-            </span>
-          </a>
-          <ul class="nav-menu" id="nav-menu">
-            <li><a href="index.html" class="nav-link active">Home</a></li>
-            <li><a href="#features" class="nav-link">Features</a></li>
-            <li><a href="#showcase" class="nav-link">Showcase</a></li>
-            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-            <li><a href="news.html" class="nav-link">News</a></li>
-            <li><a href="developer.html" class="nav-link">Developer</a></li>
+    <header class="gnav" id="gnav">
+      <nav class="wrap-wide gnav-inner" aria-label="Site">
+        <a class="brand" href="index.html" aria-label="LithoQuant home">
+          <img src="assets/images/branding/icons.svg" alt="" />
+          <span>LithoQuant</span>
+        </a>
+        <ul class="gnav-links" id="gnav-links">
+          <li><a href="index.html" aria-current="page">Overview</a></li>
+          <li><a href="index.html#agent">AI Agent</a></li>
+          <li><a href="index.html#new">What's New</a></li>
+          <li><a href="index.html#editions">Editions</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="developer.html">Team</a></li>
+        </ul>
+        <button class="gnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gnav-links">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </header>
+
+    <div class="lnav" id="lnav">
+      <div class="wrap-wide lnav-inner">
+        <a class="lnav-title" href="#top">LithoQuant 2.2</a>
+        <div class="lnav-right">
+          <ul class="lnav-links">
+            <li><a href="#film">Film</a></li>
+            <li><a href="#petrophysics">Petrophysics</a></li>
+            <li><a href="#geomechanics">Geomechanics</a></li>
+            <li><a href="#gas">Mud Gas</a></li>
+            <li><a href="#seismic">Rock Physics and Seismic</a></li>
+            <li><a href="#ml">Machine Learning</a></li>
+            <li><a href="#agent">AI Agent</a></li>
           </ul>
-          <button type="button" class="theme-toggle-btn" aria-label="Switch to dark theme" aria-pressed="false">
-            <i class="toggle-icon fas fa-moon" aria-hidden="true"></i> <span class="toggle-text">Dark</span>
-          </button>
-          <a href="#download" class="navbar-cta">Request Demo <i class="fas fa-arrow-right"></i></a>
-          <button
-            class="hamburger"
-            id="hamburger"
-            aria-label="Toggle menu"
-            aria-expanded="false"
-            aria-controls="nav-menu"
-          >
-            <span></span><span></span><span></span>
-          </button>
+          <a class="btn btn-sm" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20demo%20request">Request a demo</a>
         </div>
       </div>
-    </nav>
+    </div>
 
     <main id="main">
-      <!-- ================= HERO ================= -->
-      <section id="home" class="hero">
-        <div class="bg-contours" aria-hidden="true"></div>
-        <div class="bg-grid" aria-hidden="true"></div>
-        <div class="container">
-          <div class="hero-intro">
-            <div class="eyebrow reveal">
-              <i class="fas fa-layer-group"></i> Petrophysical analysis · v1.1
-            </div>
-            <h1 class="hero-title reveal" style="--d: 0.05s">
-              See more in every well.<br /><span class="accent">Decide with confidence.</span>
-            </h1>
-            <p class="hero-subtitle reveal" style="--d: 0.14s">
-              LithoQuant brings well-log visualization, petrophysical calculations, and
-              interpretation into one focused desktop workspace.
+      <!-- Hero -->
+      <section class="hero" id="top">
+        <div class="wrap">
+          <span class="eyebrow reveal">New in 2.2</span>
+          <h1 class="display reveal" style="--d: 0.05s">LithoQuant</h1>
+          <p class="lede reveal" style="--d: 0.12s">
+            From raw logs to a decision. Petrophysics, rock physics, seismic well ties and
+            geomechanics in one window, with every result traced back to its inputs.
+          </p>
+          <div class="cta-row reveal" style="--d: 0.2s">
+            <a class="btn" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20demo%20request">Request a demo</a>
+            <a class="more" href="#film">Watch the film</a>
+          </div>
+        </div>
+        <figure class="hero-shot" id="hero-shot">
+          <img
+            src="assets/images/app/hero.jpg"
+            width="2400"
+            height="1357"
+            alt="LithoQuant 2.2.3 main window: the 62-TpX-11 well with gamma ray, resistivity, density and neutron, pay flags, clay volume, porosity, two water saturation models and permeability across the Sand A interval, with the Inspector showing PHIE statistics"
+            fetchpriority="high"
+          />
+        </figure>
+      </section>
+
+      <!-- Highlights -->
+      <section class="highlights" aria-labelledby="hl-title">
+        <div class="wrap-wide highlights-head">
+          <h2 class="headline" id="hl-title">Get the highlights.</h2>
+          <a class="more" href="#new">See what's new in 2.2</a>
+        </div>
+        <div class="rail" id="rail" tabindex="0" aria-label="Highlights, scroll sideways">
+          <article class="card">
+            <p class="card-copy">
+              <strong>One project for the whole well.</strong> Load LAS, DLIS, Excel or CSV,
+              check the curves, and carry porosity, saturation and permeability into rock
+              physics, the well tie and the mechanical earth model.
             </p>
-            <div class="hero-buttons reveal" style="--d: 0.22s">
-              <a href="#download" class="btn btn-primary">
-                <i class="fas fa-paper-plane"></i> Request a Demo
-              </a>
-              <a href="#showcase" class="btn btn-ghost">
-                <i class="fas fa-images"></i> Explore the Software
-              </a>
-            </div>
-            <p class="hero-origin reveal" style="--d: 0.28s">
-              Developed at Geophysical Engineering, Institut Teknologi Sepuluh Nopember.
+            <div class="card-media"><img src="assets/images/app/pickett.jpg" alt="Pickett plot page with Rw, m and n handles" loading="lazy" /></div>
+          </article>
+          <article class="card">
+            <p class="card-copy">
+              <strong>Draw the shale base line on the track.</strong> In the NCT Editor the GR
+              and sonic base lines are drawn and dragged right on the logs, and pore
+              pressure follows them.
             </p>
-          </div>
-
-          <div class="hero-media hero-product reveal" style="--d: 0.18s">
-              <div class="hero-window">
-                <div class="window-bar">
-                  <div class="window-dots"><span></span><span></span><span></span></div>
-                  <div class="window-title">LithoQuant - Well A-011 · Track Display</div>
-                  <div class="window-actions"><i class="fas fa-expand"></i></div>
-                </div>
-                <div class="window-body">
-                  <img
-                    src="assets/images/screenshots/track-display.jpeg"
-                    alt="LithoQuant multi-track log display with gamma ray, resistivity, density and porosity tracks"
-                    loading="eager"
-                  />
-                </div>
-              </div>
-              <div class="float-card fc-1" aria-hidden="true">
-                <span class="fc-icon"><i class="fas fa-shield-halved"></i></span>
-                <span>
-                  <span class="fc-label">Every value</span>
-                  <span class="fc-value">SHA-256 logged</span>
-                </span>
-              </div>
-              <div class="float-card fc-2" aria-hidden="true">
-                <span class="fc-icon"><i class="fas fa-vial-circle-check"></i></span>
-                <span>
-                  <span class="fc-label">Test suite</span>
-                  <span class="fc-value">687 passing</span>
-                </span>
-              </div>
-          </div>
-          <div class="hero-trust hero-proofbar reveal" style="--d: 0.25s">
-            <span><span class="trust-dot"></span><strong>SHA-256</strong> audit trail</span>
-            <span><strong>687</strong> automated tests</span>
-            <span><strong>12</strong> integrated modules</span>
-            <span>Windows · macOS · Linux</span>
-          </div>
-        </div>
-
-        <!-- Live log ticker -->
-      </section>
-
-      <!-- ================= STATS ================= -->
-      <section class="stats-band" aria-label="Key numbers">
-        <div class="container">
-          <div class="stats-grid">
-            <div class="stat-cell">
-              <div class="stat-value"><span>687</span></div>
-              <div class="stat-label">Automated tests</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-value"><span>15</span><span class="unit">+</span></div>
-              <div class="stat-label">Calculation methods</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-value"><span>12</span></div>
-              <div class="stat-label">Integrated modules</div>
-            </div>
-            <div class="stat-cell">
-              <div class="stat-value"><span>5</span></div>
-              <div class="stat-label">Export formats</div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- Product views: start with the instrument, then choose a workflow. -->
-      <section id="showcase" class="showcase showcase-workbench">
-        <div class="container container-wide">
-          <div class="showcase-heading">
-            <div>
-              <div class="eyebrow reveal"><i class="fas fa-images"></i> Inside LithoQuant</div>
-              <h2 class="reveal">One workspace. Every layer of the well.</h2>
-            </div>
-            <p class="reveal">
-              Explore the real interface—from multi-track log interpretation to calculations
-              and geomechanics.
+            <div class="card-media"><img src="assets/images/app/geomech-nct.jpg" alt="Geomechanics NCT Editor with shale base lines on the GR and sonic tracks" loading="lazy" /></div>
+          </article>
+          <article class="card">
+            <p class="card-copy">
+              <strong>Find the angle that tells the fluid apart.</strong> The EEI chi scan tests
+              every angle, zone by zone, against the logs you choose.
             </p>
-          </div>
-
-          <div class="showcase-layout">
-            <div class="showcase-viewer reveal">
-              <div class="viewer-frame" id="viewer-frame" data-lightbox>
-                <img
-                  id="viewer-img"
-                  src="assets/images/screenshots/track-display.jpeg"
-                  alt="LithoQuant multi-track log display for Well A-011"
-                />
-                <button class="viewer-expand" aria-label="Expand screenshot">
-                  <i class="fas fa-expand"></i>
-                </button>
-                <div class="viewer-caption">
-                  <span id="viewer-cap">Multi-track display · Well A-011</span>
-                  <span class="vc-tag">LithoQuant v1.1</span>
-                </div>
-              </div>
-            </div>
-
-            <div class="showcase-tabs reveal" role="tablist" aria-label="Choose an application view">
-              <button class="showcase-tab active" data-tab="v1" data-img="assets/images/screenshots/track-display.jpeg" data-cap="Multi-track display · Well A-011">
-                <span class="st-index">01</span><span class="st-body"><h4>Log display</h4><p>Tracks, scales, and crossover shading</p></span>
-              </button>
-              <button class="showcase-tab" data-tab="v2" data-img="assets/images/screenshots/petrophysical-calculation.png" data-cap="Petrophysical calculations · audited">
-                <span class="st-index">02</span><span class="st-body"><h4>Calculations</h4><p>Porosity, saturation, permeability</p></span>
-              </button>
-              <button class="showcase-tab" data-tab="v3" data-img="assets/images/screenshots/crossplot.jpeg" data-cap="Crossplot analysis · QC">
-                <span class="st-index">03</span><span class="st-body"><h4>Crossplots</h4><p>Lithology and quality control</p></span>
-              </button>
-              <button class="showcase-tab" data-tab="v4" data-img="assets/images/screenshots/alltrack.png" data-cap="All tracks · 5-track display · 1:5000">
-                <span class="st-index">04</span><span class="st-body"><h4>Five-track overview</h4><p>Compare key curves together</p></span>
-              </button>
-              <button class="showcase-tab" data-tab="v5" data-img="assets/images/screenshots/porepress.png" data-cap="Pore pressure · all methods · TVD vs pressure">
-                <span class="st-index">05</span><span class="st-body"><h4>Pore pressure</h4><p>Multiple methods and calibration</p></span>
-              </button>
-              <button class="showcase-tab" data-tab="v6" data-img="assets/images/screenshots/stresses.png" data-cap="Stresses · gradient and effective stress">
-                <span class="st-index">06</span><span class="st-body"><h4>Stress analysis</h4><p>Gradients and faulting regimes</p></span>
-              </button>
-              <button class="showcase-tab" data-tab="v7" data-img="assets/images/screenshots/safemudwindow.png" data-cap="Mud weight window · TVD vs pressure">
-                <span class="st-index">07</span><span class="st-body"><h4>Mud-weight window</h4><p>See the safe operating range</p></span>
-              </button>
-            </div>
-          </div>
+            <div class="card-media"><img src="assets/images/app/rockphysics-eei.jpg" alt="Rock Physics EEI chi scan with correlation curves per zone" loading="lazy" /></div>
+          </article>
+          <article class="card">
+            <p class="card-copy">
+              <strong>Tie the well to the seismic.</strong> Wavelets from the seismic or from
+              wells, bulk shift and phase, stretch and squeeze, with the correlation in view
+              at every step.
+            </p>
+            <div class="card-media"><img src="assets/images/app/well-tie.jpg" alt="Seismic Well Tie window with synthetic, seismic and cross-correlation" loading="lazy" /></div>
+          </article>
+          <article class="card">
+            <p class="card-copy">
+              <strong>Machine learning that shows its work.</strong> Every model is scored on
+              wells it never saw, and every prediction can be split into what each log
+              contributed.
+            </p>
+            <div class="card-media"><img src="assets/images/app/ml-train.jpg" alt="Machine Learning workspace training a boosted-tree lithology model" loading="lazy" /></div>
+          </article>
+          <article class="card">
+            <p class="card-copy">
+              <strong>An AI agent that asks before it stores.</strong> Ask in plain words.
+              LithoQuant shows every value it would use and waits for your yes.
+            </p>
+            <div class="card-media"><img src="assets/images/app/agent-pick.jpg" alt="The AI agent's GR clean and shale lines on a histogram in the LithoQuant window" loading="lazy" /></div>
+          </article>
+        </div>
+        <div class="rail-controls">
+          <button class="round-btn" type="button" id="rail-prev" aria-label="Previous highlight">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          </button>
+          <div class="dots" id="rail-dots" role="group" aria-label="Choose a highlight"></div>
+          <button class="round-btn" type="button" id="rail-next" aria-label="Next highlight">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7" /></svg>
+          </button>
         </div>
       </section>
 
-      <!-- ================= WORKFLOW ================= -->
-      <section id="workflow">
-        <div class="container">
-          <div class="workflow-layout">
-            <div class="workflow-overview">
-              <div class="eyebrow reveal"><i class="fas fa-route"></i> A connected workflow</div>
-              <h2 class="reveal">The work moves forward. Your context stays with it.</h2>
-              <p class="reveal">
-                Go from raw LAS data to a decision-ready handoff without rebuilding the work
-                in a different tool at every step.
-              </p>
-              <a class="link-arrow reveal" href="#features">Explore the capabilities <i class="fas fa-arrow-right"></i></a>
-            </div>
-            <div class="workflow-grid">
-            <article class="step-card reveal">
-              <div class="step-num">01</div>
-              <h3>Load</h3>
-              <p>Drop LAS files in. Headers parsed, curves indexed, units normalized - ready in seconds.</p>
-              <span class="step-meta">LAS · CSV · ASCII</span>
-            </article>
-            <article class="step-card reveal" style="--d: 0.1s">
-              <div class="step-num">02</div>
-              <h3>Visualize</h3>
-              <p>Drag curves across a multi-track display. Zoom, pan, and shade crossovers to spot pay fast.</p>
-              <span class="step-meta">Multi-track · 1:200 to 1:5000</span>
-            </article>
-            <article class="step-card reveal" style="--d: 0.2s">
-              <div class="step-num">03</div>
-              <h3>Calculate</h3>
-              <p>Vshale to permeability in one click. Fifteen-plus methods, every value SHA-256 logged.</p>
-              <span class="step-meta">15+ audited methods</span>
-            </article>
-            <article class="step-card reveal" style="--d: 0.3s">
-              <div class="step-num">04</div>
-              <h3>Decide</h3>
-              <p>Export LAS, Excel, CSV, ASCII, or PDF with the audit trail attached. Hand off clean.</p>
-              <span class="step-meta">5 export formats</span>
-            </article>
-            </div>
-          </div>
+      <!-- Film -->
+      <section class="film on-night" id="film" aria-labelledby="film-title">
+        <div class="wrap head-block center">
+          <h2 class="headline reveal" id="film-title">Watch a well come into focus.</h2>
+          <p class="lede reveal" style="--d: 0.08s">
+            From six thousand feet of log to one reservoir sand, every track stays in step:
+            shading, lithology patterns, zones and pay flags.
+          </p>
         </div>
+        <div class="film-frame reveal" style="--d: 0.12s">
+          <video
+            data-film
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="assets/images/app/film-poster.jpg"
+            aria-label="Screen recording: LithoQuant zooms from the whole 62-TpX-11 well into the Sand A interval and pans through it"
+          >
+            <source src="assets/images/app/film.mp4" type="video/mp4" />
+          </video>
+          <button class="film-toggle is-paused" type="button" aria-label="Play film">
+            <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg>
+            <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg>
+          </button>
+        </div>
+        <p class="note center wrap" style="margin-top: 18px">
+          Recorded in LithoQuant 2.2.3 on the public Teapot Dome well 62-TpX-11.
+        </p>
       </section>
 
-      <!-- ================= FEATURES ================= -->
-      <section id="features" class="features">
-        <div class="container">
-          <div class="section-head">
-            <div class="eyebrow reveal"><i class="fas fa-layer-group"></i> Capabilities</div>
-            <h2 class="reveal">A complete well-log analysis workspace.</h2>
-            <p class="reveal">
-              Bring visualization, petrophysical calculations, quality control, and advanced
-              subsurface workflows together in one desktop application.
+      <!-- Petrophysics -->
+      <section class="section bg-2" id="petrophysics" aria-labelledby="petro-title">
+        <div class="wrap-wide">
+          <div class="head-block">
+            <span class="eyebrow reveal">Petrophysics</span>
+            <h2 class="headline reveal" id="petro-title">Every method you reach for. All in one place.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              Shale volume, total and effective porosity, water saturation with Archie and the
+              shaly-sand models, permeability and net pay. Run them over the whole well, an
+              interval, or zone by zone, and <strong>every run is recorded</strong> with its
+              method, parameters and input curves.
             </p>
           </div>
+          <div class="feature-shot reveal">
+            <img src="assets/images/app/sonic-saturation.jpg" alt="Sonic Saturation (Vp-Vs) page computing water saturation from DTC, DTS, RHOB and PHIT" loading="lazy" />
+            <p class="note" style="margin-top: 14px">Sonic Saturation (Vp-Vs), arriving in the next update.</p>
+          </div>
+          <div class="points">
+            <div class="point reveal">
+              <h3>Water saturation without resistivity.</h3>
+              <p>Sonic Saturation reads total water saturation from the Vp-Vs plane, after Omovie (2024, 2025), with fluids from Batzle and Wang.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.06s">
+              <h3>Pickett, Hingle and the buckle chart.</h3>
+              <p>Pick Rw and m with handles on the plot. A third handle for n arrives in the next update.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.12s">
+              <h3>Mineral solver, NMR, formation tests.</h3>
+              <p>Least squares or Bayesian mineral inversion, calibrated to core, alongside rock typing and saturation-height functions.</p>
+            </div>
+            <div class="point reveal">
+              <h3>Quality control that looks at logs together.</h3>
+              <p>Multivariate Outliers flags samples whose combination of logs is unusual while each log alone is in range.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.06s">
+              <h3>Edit without starting over.</h3>
+              <p>Despiking, smoothing, splicing, normalisation and depth shifting, each one a single step of Undo.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.12s">
+              <h3>One field or a hundred wells.</h3>
+              <p>Correlation with templates, formation tops and zone sets, multi-well QC and a 3D geomodel view.</p>
+            </div>
+          </div>
+        </div>
+      </section>
 
-          <div class="pillars-grid">
-            <!-- Pillar 1: Core -->
-            <article class="pillar pillar-core reveal">
-              <div class="pillar-header">
-                <div class="pillar-glyph"><i class="fas fa-layer-group"></i></div>
-                <div>
-                  <span class="pillar-kicker">Interpretation essentials</span>
-                  <h3>Core Petrophysics</h3>
-                  <p>From raw logs to trusted curves - every calculation audited.</p>
-                </div>
+      <!-- Geomechanics -->
+      <section class="section" id="geomechanics" aria-labelledby="geo-title">
+        <div class="wrap-wide split">
+          <div class="split-copy">
+            <span class="eyebrow reveal">Geomechanics</span>
+            <h2 class="headline-sm reveal" id="geo-title">A mechanical earth model you can draw on.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              Overburden, pore pressure, elastic properties, rock strength, stresses and the mud
+              weight window, for vertical and deviated wells, carried through to the
+              <strong>planned well and its casing design</strong>. Shale base lines are now drawn
+              and edited directly on the GR and sonic tracks.
+            </p>
+          </div>
+          <img class="shot reveal" style="--d: 0.1s" src="assets/images/app/geomech-nct.jpg" alt="Geomechanics window with the MEM workflow rail and the NCT Editor" loading="lazy" />
+        </div>
+        <div class="wrap-wide">
+          <div class="head-block subhead">
+            <h3 class="headline-sm reveal">From the overburden to the casing.</h3>
+            <p class="lede reveal" style="--d: 0.06s">Fifteen of its pages, on the demo well SYN-1 and a planned well beside it.</p>
+          </div>
+          <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Geomechanics, page by page">
+            <div class="gallery-stage">
+              <figure class="gallery-slide is-active" data-label="Overburden" aria-roledescription="slide">
+                <img src="assets/images/app/slides/geo/overburden.jpg" loading="lazy" alt="Geomechanics window: Overburden" decoding="async" />
+                <figcaption hidden><strong>Overburden.</strong> Integrate the density log from the seabed, with a shallow compaction model fitted where the log starts.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Pore pressure" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/pore-pressure.jpg" alt="Geomechanics window: Pore pressure" decoding="async" />
+                <figcaption hidden><strong>Pore pressure.</strong> Eaton, Bowers and Miller from the normal compaction trend, on shale samples only, checked against pressure tests and for unloading.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Shale base lines" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/nct-editor.jpg" alt="Geomechanics window: Shale base lines on the track" decoding="async" />
+                <figcaption hidden><strong>Shale base lines on the track.</strong> Draw, drag and delete the normal compaction segments right on the GR and sonic logs. Pore pressure follows.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Rock strength" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/rock-strength.jpg" alt="Geomechanics window: Rock strength" decoding="async" />
+                <figcaption hidden><strong>Rock strength.</strong> UCS, friction angle and tensile strength from more than twenty published correlations, calibrated to core.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Mud weight window" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/mud-weight-window.jpg" alt="Geomechanics window: Mud weight window" decoding="async" />
+                <figcaption hidden><strong>Mud weight window.</strong> Collapse, breakdown, losses and kick in one track, the safe window shaded, with LOT, FIT and pressure points on top.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="MEM composite log" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/mem-composite.jpg" alt="Geomechanics window: MEM composite log" decoding="async" />
+                <figcaption hidden><strong>MEM composite log.</strong> Every track of the model on one page, with calibration overlays, wellbore events and a report.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Stress polygon" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/stress-polygon.jpg" alt="Geomechanics window: Stress polygon" decoding="async" />
+                <figcaption hidden><strong>Stress polygon.</strong> Frictional equilibrium at any depth, with breakouts and tensile fractures bounding the horizontal stress.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Stereonet" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/stereonet.jpg" alt="Geomechanics window: Stereonet" decoding="async" />
+                <figcaption hidden><strong>Stereonet.</strong> Collapse pressure for every inclination and azimuth, with your trajectory and SHmax drawn on it.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Breakouts" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/breakouts.jpg" alt="Geomechanics window: Breakouts from the caliper" decoding="async" />
+                <figcaption hidden><strong>Breakouts from the caliper.</strong> Four-arm caliper breakouts picked with the World Stress Map criteria, giving the SHmax azimuth and its quality.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Image log" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/image-log.jpg" alt="Geomechanics window: Image log" decoding="async" />
+                <figcaption hidden><strong>Image log.</strong> Poles, roses and sticks of bedding, fractures and automatic dips from borehole images, new in 2.2.3.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Sand production" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/sand-production.jpg" alt="Geomechanics window: Sand production" decoding="async" />
+                <figcaption hidden><strong>Sand production.</strong> Sanding-onset pressure, critical drawdown and transient sand rate from the same model.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Planned well" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/planned-well.jpg" alt="Geomechanics window: Planned well" decoding="async" />
+                <figcaption hidden><strong>Planned well.</strong> A pre-drill prognosis: tops from the geomodel and the MEM carried from offset wells along the planned path, with P10 to P90 bounds and offset events.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Well path design" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/well-path-design.jpg" alt="Geomechanics window: Well path design" decoding="async" />
+                <figcaption hidden><strong>Well path design.</strong> Try a build, hold and drop profile and watch the mud weight window, collapse and losses move with inclination and azimuth.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Casing design" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/casing-schematic.jpg" alt="Geomechanics window: Casing design" decoding="async" />
+                <figcaption hidden><strong>Casing design.</strong> Suggest casing seats and the mud weight programme from the window, then the lightest pipe that passes.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Burst, collapse, tension" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/geo/casing-burst.jpg" alt="Geomechanics window: Burst, collapse and tension" decoding="async" />
+                <figcaption hidden><strong>Burst, collapse and tension.</strong> Load lines against the rating of every string, with each safety factor in one table.</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-meta">
+              <p class="gallery-caption"><strong>Overburden.</strong> Integrate the density log from the seabed, with a shallow compaction model fitted where the log starts.</p>
+              <div class="gallery-controls">
+                <button class="round-btn" type="button" data-prev aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg></button>
+                <button class="round-btn gallery-toggle" type="button" aria-label="Pause slideshow"><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg></button>
+                <button class="round-btn" type="button" data-next aria-label="Next screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg></button>
               </div>
-              <div class="pillar-list">
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-chart-area"></i></div>
-                  <div>
-                    <h4>Advanced Visualization <span class="feature-meta">Multi-track</span></h4>
-                    <p>Drag curves to tracks, zoom and pan, crossover shading. <em>→ Spot pay in seconds, not hours.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-calculator"></i></div>
-                  <div>
-                    <h4>Petrophysical Calculations <span class="feature-meta">15+ methods</span></h4>
-                    <p>Vshale, porosity, Sw, permeability, net pay. <em>→ One click, full audit trail.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-check-circle"></i></div>
-                  <div>
-                    <h4>Quality Control <span class="feature-meta">4 tools</span></h4>
-                    <p>Histograms, crossplots, IQR/Z outlier, gap analysis. <em>→ Trust what you export.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-pen-ruler"></i></div>
-                  <div>
-                    <h4>Data Editing <span class="feature-meta">20-level undo</span></h4>
-                    <p>Smoothing, despiking, interpolation, normalization. <em>→ Fix it, don't re-import it.</em></p>
-                  </div>
-                </div>
+            </div>
+            <div class="gallery-tabs" role="tablist" aria-label="Screens"></div>
+          </div>
+          <div class="points cols-4" style="margin-top: clamp(60px, 8vw, 100px)">
+            <div class="point reveal">
+              <span class="soon">Next update</span>
+              <h3>Hoek-Brown failure.</h3>
+              <p>Hoek-Brown and 3D Hoek-Brown on every wall page, with mi per zone or fitted to triaxial core tests.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.05s">
+              <span class="soon">Next update</span>
+              <h3>Risk against mud weight.</h3>
+              <p>Probability of collapse, losses and kick from correlated Monte Carlo samples, conditioned on what the well showed.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.1s">
+              <span class="soon">Next update</span>
+              <h3>Thermal and anisotropic stress.</h3>
+              <p>Thermal terms for a mud colder or warmer than the rock, and poroelastic stresses for a VTI rock.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.15s">
+              <span class="soon">Next update</span>
+              <h3>Pressure decline analysis.</h3>
+              <p>G-function analysis of XLOT, minifrac and DFIT records, with closure picks side by side.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mud gas -->
+      <section class="section bg-2" id="gas" aria-labelledby="gas-title">
+        <div class="wrap-wide">
+          <div class="head-block">
+            <span class="eyebrow reveal">Gas while drilling</span>
+            <h2 class="headline-sm reveal" id="gas-title">Read the gas the bit brings up.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              Mud gas chromatography from a live feed over TCP, serial or WITSML, or from a file.
+              LithoQuant computes the gas ratios, types the fluid with Haworth, Pixler and more
+              than a dozen plots, and keeps zones of interest beside the logs.
+            </p>
+          </div>
+          <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Mud gas, page by page">
+            <div class="gallery-stage">
+              <figure class="gallery-slide is-active" data-label="Composite log" aria-roledescription="slide">
+                <img src="assets/images/app/slides/gas/composite-log.jpg" loading="lazy" alt="GWD mud gas chromatography window: Gas composite log" decoding="async" />
+                <figcaption hidden><strong>Gas composite log.</strong> C1 to C5, total hydrocarbons and the key ratios down the well, ready for zones of interest.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Fluid phase" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/fluid-phase.jpg" alt="GWD mud gas chromatography window: Fluid phase" decoding="async" />
+                <figcaption hidden><strong>Fluid phase.</strong> C1/THC against C1/C2 sorts every sample into dry gas, wet gas, condensate or oil.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Haworth" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/haworth.jpg" alt="GWD mud gas chromatography window: Haworth ratios" decoding="async" />
+                <figcaption hidden><strong>Haworth ratios.</strong> Wetness, balance and character down the well, with the bands that separate gas, oil and residual.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Pixler" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/pixler.jpg" alt="GWD mud gas chromatography window: Pixler plot" decoding="async" />
+                <figcaption hidden><strong>Pixler plot.</strong> C1/C2 to C1/C5 ratio profiles against the productive band.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Fractionation" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/fractionation.jpg" alt="GWD mud gas chromatography window: Fractionation" decoding="async" />
+                <figcaption hidden><strong>Fractionation.</strong> C1/C3 against C2/C3, coloured by depth, separates dry gas, wet gas and condensate trends.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Binary plots" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/binary.jpg" alt="GWD mud gas chromatography window: Binary plots" decoding="async" />
+                <figcaption hidden><strong>Binary plots.</strong> C1 against C2, C2 against C3 and more, with reference ratio lines.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Buoyancy" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/buoyancy.jpg" alt="GWD mud gas chromatography window: Buoyancy" decoding="async" />
+                <figcaption hidden><strong>Buoyancy.</strong> Changes of C1/THC and C1/C2 with depth, read as migration, water washing or a tight seal.</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-meta">
+              <p class="gallery-caption"><strong>Gas composite log.</strong> C1 to C5, total hydrocarbons and the key ratios down the well, ready for zones of interest.</p>
+              <div class="gallery-controls">
+                <button class="round-btn" type="button" data-prev aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg></button>
+                <button class="round-btn gallery-toggle" type="button" aria-label="Pause slideshow"><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg></button>
+                <button class="round-btn" type="button" data-next aria-label="Next screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg></button>
               </div>
+            </div>
+            <div class="gallery-tabs" role="tablist" aria-label="Screens"></div>
+          </div>
+          <p class="data-note">Shown on 2,400 ft of a field well's mud gas record, C1 to C10 with the logs. Well name withheld.</p>
+        </div>
+      </section>
+
+      <!-- Rock physics and seismic -->
+      <section class="section" id="seismic" aria-labelledby="seis-title">
+        <div class="wrap-wide">
+          <div class="head-block center">
+            <span class="eyebrow reveal">Rock physics and seismic</span>
+            <h2 class="headline reveal" id="seis-title">From the log to the seismic, and back.</h2>
+          </div>
+          <div class="head-block subhead" style="margin-top: clamp(50px, 6vw, 80px)">
+            <h3 class="headline-sm reveal">Rock Physics.</h3>
+            <p class="lede reveal" style="--d: 0.06s">Elastic attributes, rock physics templates, Gassmann substitution, facies probability and the EEI χ scan, calibrated to the well.</p>
+          </div>
+          <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Rock Physics, page by page">
+            <div class="gallery-stage">
+              <figure class="gallery-slide is-active" data-label="Elastic attributes" aria-roledescription="slide">
+                <img src="assets/images/app/slides/rp/elastic-attributes.jpg" loading="lazy" alt="Rock Physics window: Elastic attributes" decoding="async" />
+                <figcaption hidden><strong>Elastic attributes.</strong> Impedances, Vp/Vs, moduli and fluid indicators from the logs, with shear estimated when the well has none.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Templates" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/rpt.jpg" alt="Rock Physics window: Rock physics templates" decoding="async" />
+                <figcaption hidden><strong>Rock physics templates.</strong> Dry-frame rock models, fluids and calibration against the log cloud of several wells at once.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Compare models" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/rpt-compare.jpg" alt="Rock Physics window: Compare models" decoding="async" />
+                <figcaption hidden><strong>Compare models.</strong> Overlay templates to see which rock model follows your sands.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Template editor" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/template-editor.jpg" alt="Rock Physics window: Your own templates" decoding="async" />
+                <figcaption hidden><strong>Your own templates.</strong> Build a template from minerals, porosity and pore shape, and keep it in the library.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Trend-normalised" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/trend-normalised.jpg" alt="Rock Physics window: Trend-normalised crossplot" decoding="async" />
+                <figcaption hidden><strong>Trend-normalised crossplot.</strong> Take compaction out with a trend per well, so wells at different depths share one plot.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Saturation" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/saturation-mfm.jpg" alt="Rock Physics window: Saturation from the crossplot" decoding="async" />
+                <figcaption hidden><strong>Saturation from the crossplot.</strong> Fluid saturation from impedance, Vp/Vs and density with the modified fluid mixing template (Ryannugroho, 2025).</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Model to logs" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/model-to-logs.jpg" alt="Rock Physics window: Model to logs" decoding="async" />
+                <figcaption hidden><strong>Model to logs.</strong> Run the template&#x27;s rock model down the well, zone by zone, and invert it for porosity and saturation.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Facies probability" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/facies-probability.jpg" alt="Rock Physics window: Facies probability" decoding="async" />
+                <figcaption hidden><strong>Facies probability.</strong> Monte Carlo clouds per facies from the rock model, and Bayesian facies probabilities along the well.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="EEI χ scan" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/rp/eei-chi.jpg" alt="Rock Physics window: EEI χ scan" decoding="async" />
+                <figcaption hidden><strong>EEI χ scan.</strong> Find the χ angle that best follows Vshale, porosity or saturation, zone by zone.</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-meta">
+              <p class="gallery-caption"><strong>Elastic attributes.</strong> Impedances, Vp/Vs, moduli and fluid indicators from the logs, with shear estimated when the well has none.</p>
+              <div class="gallery-controls">
+                <button class="round-btn" type="button" data-prev aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg></button>
+                <button class="round-btn gallery-toggle" type="button" aria-label="Pause slideshow"><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg></button>
+                <button class="round-btn" type="button" data-next aria-label="Next screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg></button>
+              </div>
+            </div>
+            <div class="gallery-tabs" role="tablist" aria-label="Screens"></div>
+          </div>
+          <div class="head-block subhead">
+            <h3 class="headline-sm reveal">Seismic Well Tie.</h3>
+            <p class="lede reveal" style="--d: 0.06s">Check-shot correction, wavelet extraction, shift, phase and stretch. Angle synthetics with Zoeppritz, Aki-Richards or Shuey arrive in the next update.</p>
+          </div>
+          <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Seismic Well Tie, page by page">
+            <div class="gallery-stage">
+              <figure class="gallery-slide is-active" data-label="The tie" aria-roledescription="slide">
+                <img src="assets/images/app/slides/tie/tie-window.jpg" loading="lazy" alt="Seismic Well Tie: Seismic Well Tie" decoding="async" />
+                <figcaption hidden><strong>Seismic Well Tie.</strong> Logs, time-depth, drift and interval velocity beside the cross-correlation, then shift, phase and stretch, step by step.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Synthetic seismogram" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/tie/synthetic.jpg" alt="Seismic Well Tie: Synthetic seismogram" decoding="async" />
+                <figcaption hidden><strong>Synthetic seismogram.</strong> Condition density and sonic, build time-depth from the sonic or check-shots, and make a Ricker or Ormsby synthetic.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Wavelet Manager" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/tie/wavelet-manager.jpg" alt="Seismic Well Tie: Wavelet Manager" decoding="async" />
+                <figcaption hidden><strong>Wavelet Manager.</strong> Every wavelet in the project with its amplitude and phase spectra, side by side.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Statistical wavelet" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/tie/wavelet-statistical.jpg" alt="Seismic Well Tie: Statistical wavelet" decoding="async" />
+                <figcaption hidden><strong>Statistical wavelet.</strong> Extract a wavelet from the volume between two horizons, at zero or constant phase.</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-meta">
+              <p class="gallery-caption"><strong>Seismic Well Tie.</strong> Logs, time-depth, drift and interval velocity beside the cross-correlation, then shift, phase and stretch, step by step.</p>
+              <div class="gallery-controls">
+                <button class="round-btn" type="button" data-prev aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg></button>
+                <button class="round-btn gallery-toggle" type="button" aria-label="Pause slideshow"><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg></button>
+                <button class="round-btn" type="button" data-next aria-label="Next screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m6 3 5 5-5 5" /></svg></button>
+              </div>
+            </div>
+            <div class="gallery-tabs" role="tablist" aria-label="Screens"></div>
+          </div>
+          <div class="tiles" style="margin-top: clamp(80px, 10vw, 130px)">
+            <article class="tile wide reveal">
+              <div class="tile-copy">
+                <h3 class="title">Seismic Viewer</h3>
+                <p>Inlines, crosslines and arbitrary lines through your wells, with horizons and the tied synthetic on the base map.</p>
+              </div>
+              <div class="tile-media"><img src="assets/images/app/seismic-viewer.jpg" alt="Seismic Viewer with base map and an inline section through well SYN-1" loading="lazy" /></div>
             </article>
-
-            <!-- Pillar 2: Scale -->
-            <article class="pillar pillar-scale reveal" style="--d: 0.12s">
-              <div class="pillar-header">
-                <div class="pillar-glyph"><i class="fas fa-diagram-project"></i></div>
-                <div>
-                  <span class="pillar-kicker">Project workflows</span>
-                  <h3>Scale &amp; Share</h3>
-                  <p>One well or a whole field - your project, your way.</p>
-                </div>
+            <article class="tile wide reveal">
+              <div class="tile-copy">
+                <h3 class="title">Reservoir Database</h3>
+                <p>Basins, wells and reservoir records your team has contributed: filter them, compare by play or formation, and draw analogs and play cut-offs from them.</p>
               </div>
-              <div class="pillar-list">
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-table-columns"></i></div>
-                  <div>
-                    <h4>Multi-Well Analysis <span class="feature-meta">Unlimited tabs</span></h4>
-                    <p>Tab-based, per-well workspaces. <em>→ Compare wells without losing context.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-floppy-disk"></i></div>
-                  <div>
-                    <h4>Project Management <span class="feature-meta">.ptx ZIP</span></h4>
-                    <p>Parquet + JSON v2, auto-save, crash recovery. <em>→ Reopen exactly where you left.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-file-export"></i></div>
-                  <div>
-                    <h4>Export Capability <span class="feature-meta">5 formats</span></h4>
-                    <p>Excel, CSV, ASCII, LAS, PDF. <em>→ Hand off clean to any stakeholder.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-route"></i></div>
-                  <div>
-                    <h4>Well Deviation 3D <span class="feature-meta">TVD</span></h4>
-                    <p>Minimum-curvature, 3D ribbon, cross-section. <em>→ True vertical depth, not just measured.</em></p>
-                  </div>
-                </div>
-              </div>
-            </article>
-
-            <!-- Pillar 3: Science -->
-            <article class="pillar pillar-science reveal" style="--d: 0.24s">
-              <div class="pillar-header">
-                <div class="pillar-glyph"><i class="fas fa-atom"></i></div>
-                <div>
-                  <span class="pillar-kicker">Advanced analysis</span>
-                  <h3>Science at the Limit</h3>
-                  <p>Where petrophysics meets drilling and geomechanics - live.</p>
-                </div>
-              </div>
-              <div class="pillar-list">
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-satellite-dish"></i></div>
-                  <div>
-                    <h4>Live Drilling Feed <span class="feature-meta">TCP / Serial</span></h4>
-                    <p>JSON-per-line, LED watchdog, auto-logging. <em>→ See the well while it drills.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-mountain"></i></div>
-                  <div>
-                    <h4>Geomechanics 1D MEM <span class="feature-meta">19 panels</span></h4>
-                    <p>Overburden to mud-weight window, stereonet, Monte Carlo. <em>→ Drill windows you can trust.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-wave-square"></i></div>
-                  <div>
-                    <h4>Rock Physics Template <span class="feature-meta">.rpt</span></h4>
-                    <p>VRH/HS models, Gassmann, calibrated band. <em>→ Tie logs to seismic, quantitatively.</em></p>
-                  </div>
-                </div>
-                <div class="feature-item">
-                  <div class="feature-icon"><i class="fas fa-flask"></i></div>
-                  <div>
-                    <h4>GWD Chromatography <span class="feature-meta">12 plots</span></h4>
-                    <p>Spider, ternary, zone of interest, field JSON. <em>→ Gas shows become decisions.</em></p>
-                  </div>
-                </div>
-              </div>
+              <div class="tile-media"><img src="assets/images/app/reservoir-db.jpg" alt="Reservoir Database Explore page comparing Vsh, porosity, saturation and permeability by play, with the wells on a map" loading="lazy" /></div>
             </article>
           </div>
         </div>
       </section>
 
-      <!-- ================= AUDIENCE ================= -->
-      <section id="audience">
-        <div class="container">
-          <div class="section-head">
-            <div class="eyebrow reveal"><i class="fas fa-users"></i> Who it serves</div>
-            <h2 class="reveal">For industry, academia, and research.</h2>
-            <p class="reveal">A practical toolkit for the people working with subsurface data.</p>
+      <!-- Machine learning -->
+      <section class="section bg-2" id="ml" aria-labelledby="ml-title">
+        <div class="wrap-wide split flip">
+          <div class="split-copy">
+            <span class="soon reveal">Next update, full edition</span>
+            <h2 class="headline-sm reveal" id="ml-title">Machine learning that shows its work.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              One workspace to classify lithology, reconstruct missing logs, cluster
+              electrofacies and learn core properties. Each model is <strong>scored on wells it
+              never saw</strong>, compared against the published relation, and flagged where
+              it is asked to predict outside its training data.
+            </p>
           </div>
-          <div class="audience-grid">
-            <article class="audience-card reveal">
-              <div class="aud-icon"><i class="fas fa-oil-well"></i></div>
-              <h3>E&amp;P Teams</h3>
-              <p>Move from LAS delivery to drill decision without switching tools - and hand off results anyone can audit.</p>
-              <ul>
-                <li><i class="fas fa-caret-right"></i> SHA-256 audit trail on every value</li>
-                <li><i class="fas fa-caret-right"></i> Mud-weight windows you can defend</li>
-                <li><i class="fas fa-caret-right"></i> Live feed while the bit turns</li>
+          <img class="shot reveal" style="--d: 0.1s" src="assets/images/app/ml-reconstruct.jpg" alt="Machine Learning workspace, log reconstruction with a P10 to P90 band" loading="lazy" />
+        </div>
+        <div class="wrap-wide">
+          <div class="points cols-4">
+            <div class="point reveal">
+              <h3>Boosted trees, tuned per fold.</h3>
+              <p>Histogram boosted trees, random forest, LightGBM and XGBoost, chosen in grouped folds inside each training fold.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.05s">
+              <h3>Bands you can trust.</h3>
+              <p>Reconstructed logs come with a conformal P10 to P90 band that holds on unseen wells.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.1s">
+              <h3>Electrofacies, your way.</h3>
+              <p>K-means, Gaussian mixture, Ward, HDBSCAN and MRGC, with an editable facies table and colours.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.15s">
+              <h3>Explained, sample by sample.</h3>
+              <p>Write each log's contribution as a curve. At every depth the contributions add up to the prediction.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI agent -->
+      <section class="agent on-night" id="agent" aria-labelledby="agent-title">
+        <div class="wrap-wide">
+          <div class="head-block center">
+            <span class="eyebrow reveal">AI agent</span>
+            <h2 class="headline reveal" id="agent-title">Ask in plain words. Confirm every value.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              LithoQuant comes with an agent server that lets any AI assistant supporting the
+              Model Context Protocol open your projects and run the same calculations you do,
+              <strong>including a model running offline on your own computer</strong>.
+            </p>
+          </div>
+
+          <div class="film-frame reveal" style="--d: 0.1s">
+            <video
+              data-film
+              muted
+              playsinline
+              preload="metadata"
+              poster="assets/images/app/agent-film-poster.jpg"
+              aria-label="Screen recording of a real AI agent session: the user asks for Vshale by zone, the agent moves the LithoQuant window and proposes GR lines, the user drags the MID-SS shale line on the histogram and confirms; then the user places the shale point on the neutron-density crossplot and confirms; the agent opens the working copy, shows both Vshale curves and compares them zone by zone"
+            >
+              <source src="assets/images/app/agent-film.mp4" type="video/mp4" />
+            </video>
+            <button class="film-toggle is-paused" type="button" aria-label="Play film">
+              <svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg>
+              <svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg>
+            </button>
+          </div>
+          <p class="note center" style="margin-top: 18px">
+            A real session, recorded in LithoQuant 2.2.3: the shale line picked on the GR histogram, then the
+            shale point on the neutron-density crossplot. The agent calls LithoQuant's MCP tools and the window
+            answers through the local link. Conversation on the left, the LithoQuant window on the right.
+          </p>
+
+          <div class="head-block center" style="margin-top: clamp(80px, 10vw, 120px)">
+            <h3 class="headline-sm reveal">Try the conversation.</h3>
+            <p class="lede reveal" style="--d: 0.06s">Two examples: pick and confirm a calculation, or plan a whole workflow from one sentence.</p>
+          </div>
+
+          <div class="agent-demo">
+            <div class="chat reveal" id="chat" aria-label="Example conversation with the LithoQuant AI agent">
+              <div class="chat-bar">
+                <div class="segmented" role="tablist" aria-label="Choose an example">
+                  <button type="button" role="tab" aria-selected="true" data-script="pick">Pick and confirm</button>
+                  <button type="button" role="tab" aria-selected="false" data-script="plan">Plan a workflow</button>
+                </div>
+                <button class="chat-replay" type="button" id="chat-replay">Replay</button>
+              </div>
+              <div class="chat-log" id="chat-log" aria-live="polite"></div>
+            </div>
+            <div class="agent-shots">
+              <figure class="reveal" style="--d: 0.08s">
+                <img src="assets/images/app/agent-pick.jpg" alt="The agent's proposed GR clean and shale lines per zone on the GR histogram, with the MID-SS shale line moved by the user to 78.7" loading="lazy" data-zoom />
+                <figcaption class="note">You drag the agent's GR lines on the histogram in the LithoQuant window. Nothing is stored here.</figcaption>
+              </figure>
+              <figure class="reveal" style="--d: 0.14s">
+                <img src="assets/images/app/agent-confirm.jpg" alt="LithoQuant asks to confirm every value before storing the agent's result; Don't run is the default button" loading="lazy" data-zoom />
+                <figcaption class="note">Then LithoQuant lists every value, with where it came from. Don't run is the default.</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p class="note center" style="margin-top: 22px">
+            Example conversations. The values and the two windows come from real runs on the
+            demo wells in LithoQuant 2.2.3.
+          </p>
+
+          <div class="promises">
+            <div class="promise reveal">
+              <h3>Your project file is never written.</h3>
+              <p>Results go into a new working copy beside your project. The original stays exactly as it was.</p>
+            </div>
+            <div class="promise reveal" style="--d: 0.06s">
+              <h3>Nothing is stored without your yes.</h3>
+              <p>Every value is shown first, defaults included, with the input curves and every zone's top and base.</p>
+            </div>
+            <div class="promise reveal" style="--d: 0.12s">
+              <h3>Everything stays on your computer.</h3>
+              <p>The agent reads only the folders you list and talks to the window through a local link you switch on.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- What's new -->
+      <section class="section" id="new" aria-labelledby="new-title">
+        <div class="wrap">
+          <div class="head-block">
+            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 2.2.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              Version 2.2.3 shipped on 10 December 2026. The next update is already well along.
+            </p>
+          </div>
+          <div class="news-cols">
+            <div class="news-col reveal">
+              <h3>Available now</h3>
+              <p class="note">LithoQuant 2.2.3, released 10 December 2026.</p>
+              <ul class="changes">
+                <li><strong>Shale base lines on the NCT tracks</strong><span>Segments that slope, drawn and dragged on the GR and log tracks, with Undo for every edit.</span></li>
+                <li><strong>Image Log page in Geomechanics</strong><span>Borehole images with breakout and induced-fracture picking inside the MEM workflow.</span></li>
+                <li><strong>Rock physics, eleven requests answered</strong><span>New rock models, Model to Logs and Model QC, Predict Logs, Facies Probability and the EEI chi scan.</span></li>
+                <li><strong>Undo for calculations and deletions</strong><span>A calculation's curves come back out in one Edit, Undo step named after the page.</span></li>
+                <li><strong>Edit a recorded workflow</strong><span>Change a step's values before you replay it on other wells.</span></li>
+                <li><strong>AI agent window link</strong><span>Pick GR lines, Rw and the neutron-density points in the window, then confirm.</span></li>
               </ul>
-            </article>
-            <article class="audience-card reveal" style="--d: 0.12s">
-              <div class="aud-icon"><i class="fas fa-graduation-cap"></i></div>
-              <h3>Universities</h3>
-              <p>Teach petrophysics with a real instrument, not slide rules. Academic licenses keep classrooms fully equipped.</p>
-              <ul>
-                <li><i class="fas fa-caret-right"></i> Free academic licensing</li>
-                <li><i class="fas fa-caret-right"></i> Easy to learn, built for professional analysis</li>
-                <li><i class="fas fa-caret-right"></i> Developed inside a university</li>
+            </div>
+            <div class="news-col reveal" style="--d: 0.08s">
+              <h3>Next update</h3>
+              <p class="note">In development. Ask us for early access.</p>
+              <ul class="changes">
+                <li><strong>Machine Learning workspace</strong><span>Lithology, reconstruction, electrofacies, core properties and ONNX models, in the full edition.</span></li>
+                <li><strong>Sonic Saturation and Sonic Gas Indicator</strong><span>Water saturation from Vp-Vs, and gas sands from the travel time gradient.</span></li>
+                <li><strong>Multivariate Outliers</strong><span>Robust Mahalanobis distance, Isolation Forest or LOF, one rock type at a time.</span></li>
+                <li><strong>Geomechanics, remaining MEM stages</strong><span>Hoek-Brown, QRA risk, thermal and VTI stresses, weak bedding planes and pressure decline analysis.</span></li>
+                <li><strong>Calculations in the background</strong><span>Long runs work in their own window while you keep using the rest of LithoQuant.</span></li>
+                <li><strong>The agent runs most of the program</strong><span>Import DLIS, CSV and Excel, build the MEM, run rock physics and tie wells, all confirmed with you.</span></li>
               </ul>
-            </article>
-            <article class="audience-card reveal" style="--d: 0.24s">
-              <div class="aud-icon"><i class="fas fa-microscope"></i></div>
-              <h3>Researchers</h3>
-              <p>Rock physics templates, gas-well data chromatography, and Monte Carlo uncertainty - methods you can cite.</p>
-              <ul>
-                <li><i class="fas fa-caret-right"></i> Gassmann and VRH/HS modeling</li>
-                <li><i class="fas fa-caret-right"></i> Reproducible, exportable workflows</li>
-                <li><i class="fas fa-caret-right"></i> Open scientific advisory board</li>
-              </ul>
-            </article>
+            </div>
           </div>
+          <p style="margin-top: 34px"><a class="more" href="news.html">Read the release notes</a></p>
         </div>
       </section>
 
-      <!-- ================= LICENSING ================= -->
-      <section id="licensing" class="licensing">
-        <div class="container">
-          <div class="section-head">
-            <div class="eyebrow sand reveal"><i class="fas fa-tag"></i> Licensing</div>
-            <h2 class="reveal">Flexible licensing for every team.</h2>
-            <p class="reveal">
-              Talk to us about a trial, individual, corporate, or academic license.
-              Every license includes the full feature set.
-            </p>
+      <!-- Editions -->
+      <section class="section bg-2" id="editions" aria-labelledby="ed-title">
+        <div class="wrap">
+          <div class="head-block center">
+            <h2 class="headline reveal" id="ed-title">Which LithoQuant is right for you?</h2>
           </div>
-          <div class="pricing-grid">
-            <article class="price-card reveal">
-              <div class="price-icon"><i class="fas fa-stopwatch"></i></div>
+          <div class="editions">
+            <article class="edition reveal">
+              <h3 class="title">LithoQuant</h3>
+              <p class="edition-sub">Everything for interpretation.</p>
+              <ul>
+                <li>Log display, QC and editing</li>
+                <li>Petrophysics, single well and multi-well</li>
+                <li>Rock physics and Gassmann substitution</li>
+                <li>Seismic well tie and seismic viewer</li>
+                <li>1D mechanical earth model and wellbore stability</li>
+                <li>Mud gas and image logs</li>
+                <li>Reservoir database</li>
+              </ul>
+              <a class="btn btn-outline" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20edition">Ask about LithoQuant</a>
+            </article>
+            <article class="edition reveal" style="--d: 0.08s">
+              <h3 class="title">LithoQuant Full</h3>
+              <p class="edition-sub">Everything in LithoQuant, plus:</p>
+              <ul>
+                <li class="plus">AI agent server for MCP assistants</li>
+                <li class="plus">Machine Learning workspace</li>
+                <li class="plus">ML lithology classifier</li>
+                <li class="plus">Deep models from the AI Lab (ONNX)</li>
+                <li>Some modules are licensed separately</li>
+              </ul>
+              <a class="btn" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20Full%20edition">Ask about LithoQuant Full</a>
+            </article>
+          </div>
+
+          <div class="ways">
+            <div class="way reveal">
               <h3>Trial</h3>
-              <p class="price-for">Test the full instrument before you commit.</p>
-              <div class="price-amount">Free<span>30 days · full features</span></div>
-              <ul>
-                <li><i class="fas fa-check"></i> Complete feature set</li>
-                <li><i class="fas fa-check"></i> No payment details</li>
-                <li><i class="fas fa-check"></i> Sample wells included</li>
-              </ul>
-              <a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Trial LithoQuant" class="btn btn-ghost">Start Trial</a>
-            </article>
-
-            <article class="price-card reveal" style="--d: 0.08s">
-              <div class="price-icon"><i class="fas fa-user"></i></div>
-              <h3>Personal</h3>
-              <p class="price-for">Independent consultants and individual engineers.</p>
-              <div class="price-amount">Contact us<span>Perpetual · 1 seat</span></div>
-              <ul>
-                <li><i class="fas fa-check"></i> All 12 modules</li>
-                <li><i class="fas fa-check"></i> Updates included</li>
-                <li><i class="fas fa-check"></i> Email support</li>
-              </ul>
-              <a href="mailto:kadek.palgunadi@its.ac.id?subject=Personal License LithoQuant" class="btn btn-ghost">Get Pricing</a>
-            </article>
-
-            <article class="price-card featured reveal" style="--d: 0.16s">
-              <span class="price-flag">Most adopted</span>
-              <div class="price-icon"><i class="fas fa-building"></i></div>
-              <h3>Corporate</h3>
-              <p class="price-for">Exploration and drilling teams, from one office to enterprise.</p>
-              <div class="price-amount">Contact us<span>Multi-seat · volume terms</span></div>
-              <ul>
-                <li><i class="fas fa-check"></i> Volume licensing</li>
-                <li><i class="fas fa-check"></i> Onboarding for your team</li>
-                <li><i class="fas fa-check"></i> Priority support</li>
-              </ul>
-              <a href="mailto:kadek.palgunadi@its.ac.id?subject=Corporate License LithoQuant" class="btn btn-primary">Talk to Us</a>
-            </article>
-
-            <article class="price-card reveal" style="--d: 0.24s">
-              <div class="price-icon"><i class="fas fa-graduation-cap"></i></div>
+              <p>Thirty days with the full feature set and sample wells.</p>
+              <a class="more" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20trial">Start a trial</a>
+            </div>
+            <div class="way reveal" style="--d: 0.05s">
               <h3>Academic</h3>
-              <p class="price-for">Teaching and research at educational institutions.</p>
-              <div class="price-amount">Contact us<span>Classroom terms</span></div>
-              <ul>
-                <li><i class="fas fa-check"></i> Lab and classroom use</li>
-                <li><i class="fas fa-check"></i> Research-friendly workflows</li>
-                <li><i class="fas fa-check"></i> Teaching materials</li>
-              </ul>
-              <a href="mailto:kadek.palgunadi@its.ac.id?subject=Academic License LithoQuant" class="btn btn-ghost">Apply</a>
-            </article>
+              <p>Classroom and research terms for universities.</p>
+              <a class="more" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20academic%20licence">Apply</a>
+            </div>
+            <div class="way reveal" style="--d: 0.1s">
+              <h3>Personal</h3>
+              <p>One seat for consultants and independent engineers.</p>
+              <a class="more" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20personal%20licence">Get pricing</a>
+            </div>
+            <div class="way reveal" style="--d: 0.15s">
+              <h3>Corporate</h3>
+              <p>Several seats, floating licences and onboarding.</p>
+              <a class="more" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20corporate%20licence">Talk to us</a>
+            </div>
           </div>
+
+          <dl class="specs reveal">
+            <div class="specs-row"><dt>Runs on</dt><dd>Windows 10 and 11 (64-bit), macOS 12 or later including Apple silicon, Ubuntu 20.04 or later</dd></div>
+            <div class="specs-row"><dt>Reads</dt><dd>LAS, DLIS, Excel, CSV, ASCII, SEG-Y, check-shots, formation tops and well surveys</dd></div>
+            <div class="specs-row"><dt>Writes</dt><dd>LAS, Excel, CSV and PDF reports; projects are saved as .ptx files</dd></div>
+            <div class="specs-row"><dt>Offline</dt><dd>Air-gapped installations work with a local licence file</dd></div>
+          </dl>
         </div>
       </section>
 
-      <!-- ================= ABOUT ================= -->
-      <section id="about">
-        <div class="container">
-          <div class="about-grid">
-            <div class="about-copy">
-              <div class="eyebrow reveal"><i class="fas fa-caret-down"></i> Origin</div>
-              <h2 class="reveal">Developed at ITS, informed by real workflows.</h2>
-              <p class="reveal">
-                LithoQuant is developed by students and lecturers at Geophysical Engineering,
-                Institut Teknologi Sepuluh Nopember - with scientific advisors from
-                petrophysics, seismology, and industry practice.
-              </p>
-              <p class="reveal">
-                The result is professional petrophysical software designed to support both
-                education and industry analysis.
-              </p>
-              <div class="about-meta reveal">
-                <span class="meta-chip"><i class="fas fa-shield-halved"></i> SHA-256 audit trail</span>
-                <span class="meta-chip"><i class="fas fa-bolt"></i> Vectorized NumPy core</span>
-                <span class="meta-chip"><i class="fas fa-vial"></i> 687 tests · CI</span>
-                <span class="meta-chip"><i class="fas fa-university"></i> ITS Geophysical Engineering</span>
-              </div>
-            </div>
-            <div class="team-preview reveal reveal-right">
-              <div class="team-mini">
-                <img class="avatar" src="assets/images/team/Darian.jpeg" alt="Darian Syafadhlin Wiriokusumo" loading="lazy" />
-                <div>
-                  <h4>Darian Syafadhlin Wiriokusumo</h4>
-                  <span>Software Debugger</span>
-                </div>
-              </div>
-              <div class="team-mini">
-                <img class="avatar" src="assets/images/team/Fauzan.jpeg" alt="Muhammad Vyandra Fauzan Azhima" loading="lazy" />
-                <div>
-                  <h4>Muhammad Vyandra Fauzan Azhima</h4>
-                  <span>Software Debugger</span>
-                </div>
-              </div>
-              <div class="team-mini">
-                <img class="avatar" src="assets/images/team/Zechryan.jpeg" alt="Zechrya Mezantika Zufran" loading="lazy" />
-                <div>
-                  <h4>Zechrya Mezantika Zufran</h4>
-                  <span>Software Debugger</span>
-                </div>
-              </div>
-              <div class="team-mini">
-                <img class="avatar" src="assets/images/team/Reyja.jpeg" alt="Reyja Akbar Kertadiwangsa" loading="lazy" />
-                <div>
-                  <h4>Reyja Akbar Kertadiwangsa</h4>
-                  <span>Software Debugger</span>
-                </div>
-              </div>
-              <div class="team-mini">
-                <img class="avatar" src="assets/images/team/Tono.jpeg" alt="Antonius Hardiantono Karurukan" loading="lazy" />
-                <div>
-                  <h4>Antonius Hardiantono Karurukan</h4>
-                  <span>Software Debugger</span>
-                </div>
-              </div>
-              <div class="about-cta">
-                <a href="developer.html" class="link-arrow">Meet the full team <i class="fas fa-arrow-right"></i></a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ================= CTA ================= -->
-      <section id="download">
-        <div class="container">
-          <div class="cta-panel reveal reveal-scale">
-            <div class="bg-contours" aria-hidden="true"></div>
-            <div class="eyebrow sand reveal"><i class="fas fa-arrow-right"></i> Get started</div>
-            <h2 class="reveal">See your own wells in LithoQuant.</h2>
-            <p class="reveal">
-              Book a free demo and consultation - bring a real LAS file and we will take it
-              from raw log to interpreted answer, live.
+      <!-- Origin -->
+      <section class="section" id="about" aria-labelledby="about-title">
+        <div class="wrap">
+          <div class="head-block center">
+            <span class="eyebrow reveal">Made at ITS</span>
+            <h2 class="headline reveal" id="about-title">Built by geoscientists, for geoscientists.</h2>
+            <p class="lede reveal" style="--d: 0.08s">
+              LithoQuant is developed at Geophysical Engineering, Institut Teknologi Sepuluh
+              Nopember, with advisors from petrophysics, seismology and industry practice.
             </p>
-            <div class="cta-actions reveal">
-              <a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Demo LithoQuant" class="btn btn-primary btn-large">
-                <i class="fas fa-paper-plane"></i> Request a Demo
-              </a>
-              <a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Trial LithoQuant" class="btn btn-ghost btn-large">
-                <i class="fas fa-download"></i> Download 30-Day Trial
-              </a>
+            <div class="cta-row reveal">
+              <a class="more" href="developer.html">Meet the team</a>
+              <a class="more" href="gallery.html">See us at events</a>
             </div>
-            <div class="cta-notes reveal">
-              <span><i class="fas fa-reply"></i> Replies within days, not weeks</span>
-              <span><i class="fas fa-shield-halved"></i> SHA-256 audited</span>
-              <span><i class="fas fa-desktop"></i> Win · macOS · Linux</span>
-            </div>
+          </div>
+          <figure class="origin-media reveal">
+            <img src="assets/images/gallery/PIT-Hagi-2026.jpeg" alt="LithoQuant presented at the 55th HAGI Annual Scientific Meeting in Bandung" loading="lazy" />
+          </figure>
+        </div>
+      </section>
+
+      <!-- Closing call -->
+      <section class="section bg-2 center" aria-labelledby="cta-title">
+        <div class="wrap">
+          <h2 class="headline reveal" id="cta-title">See your own wells in LithoQuant.</h2>
+          <p class="lede reveal" style="--d: 0.08s; margin: 20px auto 0; max-width: 640px">
+            Bring a LAS file. We will take it from raw log to an interpreted answer with you, live.
+          </p>
+          <div class="cta-row reveal" style="--d: 0.14s">
+            <a class="btn" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20demo%20request">Request a demo</a>
+            <a class="more" href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20trial">Start a 30-day trial</a>
           </div>
         </div>
       </section>
     </main>
 
-    <!-- Footer -->
     <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-brand">
-            <a class="logo" href="index.html" aria-label="LithoQuant home">
-              <img class="logo-badge" src="assets/images/branding/icons.svg" alt="" />
-              <span>
-                <span class="logo-word">Litho<b>Quant</b></span>
-                <span class="logo-tag">Petrophysics · Quantified</span>
-              </span>
-            </a>
-            <p>Educational and commercial petrophysical analysis software. From LAS to decision in minutes.</p>
-            <div class="social-links">
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-              <a href="mailto:kadek.palgunadi@its.ac.id" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-          </div>
-          <div class="footer-section">
+      <div class="wrap-wide">
+        <p class="footer-note">
+          Screenshots and films were captured from LithoQuant 2.2.3 and its current development
+          build. Features marked "Next update" are in development and may change before release.
+        </p>
+        <div class="footer-cols">
+          <div>
             <h4>Explore</h4>
             <ul>
-              <li><a href="index.html#features">Features</a></li>
-              <li><a href="index.html#showcase">Showcase</a></li>
-              <li><a href="gallery.html">Gallery</a></li>
-              <li><a href="news.html">News</a></li>
-              <li><a href="developer.html">Developer</a></li>
+              <li><a href="index.html#petrophysics">Petrophysics</a></li>
+              <li><a href="index.html#geomechanics">Geomechanics</a></li>
+              <li><a href="index.html#gas">Mud Gas</a></li>
+              <li><a href="index.html#seismic">Rock Physics and Seismic</a></li>
+              <li><a href="index.html#ml">Machine Learning</a></li>
+              <li><a href="index.html#agent">AI Agent</a></li>
             </ul>
           </div>
-          <div class="footer-section">
-            <h4>Get started</h4>
+          <div>
+            <h4>Get LithoQuant</h4>
             <ul>
-              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Demo LithoQuant">Request demo</a></li>
-              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Trial LithoQuant">30-day trial</a></li>
-              <li><a href="index.html#licensing">Licensing</a></li>
-              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#editions">Editions</a></li>
+              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20demo%20request">Request a demo</a></li>
+              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20trial">30-day trial</a></li>
             </ul>
           </div>
-          <div class="footer-section">
+          <div>
+            <h4>About</h4>
+            <ul>
+              <li><a href="news.html">Newsroom</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="developer.html">Team</a></li>
+            </ul>
+          </div>
+          <div>
             <h4>Contact</h4>
-            <ul class="footer-contact">
-              <li>
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:kadek.palgunadi@its.ac.id">kadek.palgunadi@its.ac.id</a>
-              </li>
-              <li>
-                <i class="fas fa-university"></i>
-                <span>Geophysical Engineering, ITS, Surabaya</span>
-              </li>
+            <ul>
+              <li><a href="mailto:kadek.palgunadi@its.ac.id">kadek.palgunadi@its.ac.id</a></li>
+              <li>Geophysical Engineering, ITS, Surabaya</li>
+              <li><a href="https://www.linkedin.com/company/lithoquant/" target="_blank" rel="noopener">LinkedIn</a></li>
             </ul>
           </div>
         </div>
-        <div class="footer-bottom">
-          <p>&copy; 2024-2026 LithoQuant. All rights reserved.</p>
-          <span class="fb-tagline"><i class="fas fa-arrow-up"></i> From well logs to trusted decisions</span>
+        <div class="footer-base">
+          <span>Copyright &copy; 2024-2026 LithoQuant. All rights reserved.</span>
+          <span>Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia</span>
         </div>
       </div>
     </footer>
 
-    <div id="lightbox" class="lightbox" aria-hidden="true" aria-modal="true" role="dialog" aria-label="Image preview">
-      <button class="lightbox-close" aria-label="Close preview"><i class="fas fa-times"></i></button>
-      <img alt="Preview" />
-    </div>
-    <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
-    <div class="comfort-bar">
-      <button id="comfort-toggle" class="comfort-btn" aria-pressed="false" aria-label="Reduce motion" title="Reduce motion">
-        <i class="fas fa-leaf" aria-hidden="true"></i> <span>Reduce motion</span>
-      </button>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img alt="" />
     </div>
 
-    <script src="assets/js/script.js?v=20261027-ui2"></script>
+    <script src="assets/js/site.js?v=20261212"></script>
   </body>
 </html>

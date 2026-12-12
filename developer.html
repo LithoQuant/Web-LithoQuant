@@ -3,405 +3,268 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="The people behind LithoQuant - current team, past contributors, scientific advisors, and partners." />
-    <meta name="theme-color" content="#f5f7f4" />
-    <title>Developer - LithoQuant</title>
+    <title>Team - LithoQuant</title>
+    <meta name="description" content="The developers, scientific advisors and partners behind LithoQuant." />
+    <meta name="theme-color" content="#ffffff" />
     <link rel="icon" type="image/svg+xml" href="assets/images/branding/icons.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap"
-    />
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
-    />
-    <link rel="stylesheet" href="assets/css/style.css?v=20261027-ui2" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
+    <link rel="stylesheet" href="assets/css/site.css?v=20261212" />
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="navbar" id="navbar" aria-label="Main navigation">
-      <div class="container">
-        <div class="nav-wrapper">
-          <a class="logo" href="index.html" aria-label="LithoQuant home">
-            <img class="logo-badge" src="assets/images/branding/icons.svg" alt="" />
-            <span>
-              <span class="logo-word">Litho<b>Quant</b></span>
-              <span class="logo-tag">Petrophysics · Quantified</span>
-            </span>
-          </a>
-          <ul class="nav-menu" id="nav-menu">
-            <li><a href="index.html" class="nav-link">Home</a></li>
-            <li><a href="index.html#features" class="nav-link">Features</a></li>
-            <li><a href="index.html#showcase" class="nav-link">Showcase</a></li>
-            <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-            <li><a href="news.html" class="nav-link">News</a></li>
-            <li><a href="developer.html" class="nav-link active">Developer</a></li>
-          </ul>
-          <button type="button" class="theme-toggle-btn" aria-label="Switch to dark theme" aria-pressed="false">
-            <i class="toggle-icon fas fa-moon" aria-hidden="true"></i> <span class="toggle-text">Dark</span>
-          </button>
-          <a href="index.html#download" class="navbar-cta">Request Demo <i class="fas fa-arrow-right"></i></a>
-          <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-menu">
-            <span></span><span></span><span></span>
-          </button>
-        </div>
-      </div>
-    </nav>
+    <header class="gnav is-sticky" id="gnav">
+      <nav class="wrap-wide gnav-inner" aria-label="Site">
+        <a class="brand" href="index.html" aria-label="LithoQuant home">
+          <img src="assets/images/branding/icons.svg" alt="" />
+          <span>LithoQuant</span>
+        </a>
+        <ul class="gnav-links" id="gnav-links">
+          <li><a href="index.html">Overview</a></li>
+          <li><a href="index.html#agent">AI Agent</a></li>
+          <li><a href="index.html#new">What's New</a></li>
+          <li><a href="index.html#editions">Editions</a></li>
+          <li><a href="news.html">Newsroom</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="developer.html" aria-current="page">Team</a></li>
+        </ul>
+        <button class="gnav-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="gnav-links">
+          <span></span><span></span>
+        </button>
+      </nav>
+    </header>
 
     <main id="main">
-      <section class="page-header">
-        <div class="bg-contours" aria-hidden="true"></div>
-        <div class="container">
-          <span class="page-crumb">
-            <a href="index.html">Home</a>
-            <i class="fas fa-angle-right"></i>
-            <span>Team</span>
-          </span>
-          <h1>The people behind <span style="color: var(--teal-bright)">LithoQuant</span></h1>
-          <p>Meet the developers, scientific advisors, and partners supporting the software.</p>
+      <section class="page-hero">
+        <div class="wrap-wide">
+          <h1 class="headline reveal">The people behind LithoQuant.</h1>
+          <p class="lede reveal" style="--d: 0.08s">Developers, scientific advisors and partners at Geophysical Engineering, Institut Teknologi Sepuluh Nopember.</p>
         </div>
       </section>
 
-      <section>
-        <div class="container">
-          <div class="tab-navigation" role="tablist" aria-label="Team groups">
-            <button class="tab-btn active" data-tab="current">Current Team</button>
-            <button class="tab-btn" data-tab="past">Past Contributors</button>
-            <button class="tab-btn" data-tab="advisors">Scientific Advisors</button>
-            <button class="tab-btn" data-tab="partners">Partners &amp; Support</button>
-          </div>
-
-          <!-- Current team -->
-          <div class="tab-pane active" id="current">
-            <h2 class="pane-title">Current development team</h2>
-            <p class="tab-intro">Built by the development team at Geophysical Engineering, ITS.</p>
-            <div class="team-grid">
-              <article class="member-card reveal">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Darian.jpeg" alt="Darian Syafadhlin Wiriokusumo" loading="lazy" />
-                  <span class="member-status" title="Active"></span>
-                </div>
-                <h3>Darian Syafadhlin Wiriokusumo</h3>
-                <p class="member-role">Software Debugger</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/dariansyafw" target="_blank" rel="noopener" aria-label="LinkedIn - Darian Syafadhlin Wiriokusumo">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                  <a href="https://github.com/dariansyafw" target="_blank" rel="noopener" aria-label="GitHub - Darian Syafadhlin Wiriokusumo">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card reveal" style="--d: 0.08s">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Fauzan.jpeg" alt="Muhammad Vyandra Fauzan Azhima" loading="lazy" />
-                  <span class="member-status" title="Active"></span>
-                </div>
-                <h3>Muhammad Vyandra Fauzan Azhima</h3>
-                <p class="member-role">Software Debugger</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/vyandrafauzan/" target="_blank" rel="noopener" aria-label="LinkedIn - Muhammad Vyandra Fauzan Azhima">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                  <a href="https://github.com/pauuuujan25" target="_blank" rel="noopener" aria-label="GitHub - Muhammad Vyandra Fauzan Azhima">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card reveal" style="--d: 0.16s">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Zechryan.jpeg" alt="Zechrya Mezantika Zufran" loading="lazy" />
-                  <span class="member-status" title="Active"></span>
-                </div>
-                <h3>Zechrya Mezantika Zufran</h3>
-                <p class="member-role">Software Debugger</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/zechryamz" target="_blank" rel="noopener" aria-label="LinkedIn - Zechrya Mezantika Zufran">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                  <a href="https://github.com/zechrya" target="_blank" rel="noopener" aria-label="GitHub - Zechrya Mezantika Zufran">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card reveal" style="--d: 0.24s">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Reyja.jpeg" alt="Reyja Akbar Kertadiwangsa" loading="lazy" />
-                  <span class="member-status" title="Active"></span>
-                </div>
-                <h3>Reyja Akbar Kertadiwangsa</h3>
-                <p class="member-role">Software Debugger</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/reyjaakbark" target="_blank" rel="noopener" aria-label="LinkedIn - Reyja Akbar Kertadiwangsa">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                  <a href="https://github.com/chikentutut" target="_blank" rel="noopener" aria-label="GitHub - Reyja Akbar Kertadiwangsa">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card reveal" style="--d: 0.32s">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Tono.jpeg" alt="Antonius Hardiantono Karurukan" loading="lazy" />
-                  <span class="member-status" title="Active"></span>
-                </div>
-                <h3>Antonius Hardiantono Karurukan</h3>
-                <p class="member-role">Software Debugger</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/antoniushk/" target="_blank" rel="noopener" aria-label="LinkedIn - Antonius Hardiantono Karurukan">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                  <a href="https://github.com/antoniushk" target="_blank" rel="noopener" aria-label="GitHub - Antonius Hardiantono Karurukan">
-                    <i class="fab fa-github"></i>
-                  </a>
-                </div>
-              </article>
-
-              </div>
-          </div>
-
-          <!-- Past contributors -->
-          <div class="tab-pane" id="past">
-            <h2 class="pane-title">Past contributors</h2>
-            <p class="tab-intro">We are grateful to everyone who helped shape LithoQuant along the way.</p>
-            <div class="team-grid">
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Ulin.png" alt="M Ulin Nuha Abduh" loading="lazy" />
-                  <span class="member-status past" title="Past contributor"></span>
-                </div>
-                <h3>M Ulin Nuha Abduh</h3>
-                <p class="member-role">Developer</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-period">Sept 2024 - Des 2025</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/mulinnuhaabduh/" target="_blank" rel="noopener" aria-label="LinkedIn - M Ulin Nuha Abduh">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                  <a href="https://mulinuhaabduh.vercel.app/" target="_blank" rel="noopener" aria-label="Website - M Ulin Nuha Abduh">
-                    <i class="fas fa-globe"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Nasrul.png" alt="M Abdul Aziz Nashrullah" loading="lazy" />
-                  <span class="member-status past" title="Past contributor"></span>
-                </div>
-                <h3>M Abdul Aziz Nashrullah</h3>
-                <p class="member-role">Developer</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-period">Sept 2024 - Des 2025</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/m-abdul-aziz-nashrullah-1207171a9/" target="_blank" rel="noopener" aria-label="LinkedIn - M Abdul Aziz Nashrullah">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Hisyam.jpeg" alt="Muhammad Naufal Hisyam" loading="lazy" />
-                  <span class="member-status past" title="Past contributor"></span>
-                </div>
-                <h3>Muhammad Naufal Hisyam</h3>
-                <p class="member-role">Developer</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-period">Sept 2024 - Des 2025</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/muhammadnaufalhisyam/" target="_blank" rel="noopener" aria-label="LinkedIn - Muhammad Naufal Hisyam">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Bram.jpeg" alt="Bram Gamaliel Sitompul" loading="lazy" />
-                  <span class="member-status past" title="Past contributor"></span>
-                </div>
-                <h3>Bram Gamaliel Sitompul</h3>
-                <p class="member-role">Developer</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-period">Sept 2024 - Des 2025</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/bramsitompul/" target="_blank" rel="noopener" aria-label="LinkedIn - Bram Gamaliel Sitompul">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Omar.jpeg" alt="Omar Abdul Jabar" loading="lazy" />
-                  <span class="member-status past" title="Past contributor"></span>
-                </div>
-                <h3>Omar Abdul Jabar</h3>
-                <p class="member-role">Developer</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-period">Sept 2024 - May 2025</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/omar-abdul-jabar-b63559249/" target="_blank" rel="noopener" aria-label="LinkedIn - Omar Abdul Jabar">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                </div>
-              </article>
+      <section class="section-tight">
+        <div class="wrap-wide">
+          <div class="seg-wrap">
+            <div class="seg-light" role="tablist" aria-label="Team groups">
+              <button type="button" role="tab" aria-selected="true" aria-controls="p-current">Current team</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="p-advisors">Advisors</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="p-past">Past contributors</button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="p-partners">Partners</button>
             </div>
           </div>
 
-          <!-- Advisors -->
-          <div class="tab-pane" id="advisors">
-            <h2 class="pane-title">Scientific advisors</h2>
-            <p class="tab-intro">Experts guiding development and research direction.</p>
-            <div class="team-grid">
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Kadek.jpeg" alt="Kadek Hendrawan Palgunadi" loading="lazy" />
-                  <span class="member-status advisor" title="Advisor"></span>
-                </div>
+          <div class="panel" id="p-current" role="tabpanel">
+            <p class="panel-intro">The development team at Geophysical Engineering, ITS.</p>
+            <article class="lead-person reveal">
+              <img src="assets/images/team/Kadek.jpeg" alt="Kadek Hendrawan Palgunadi, S.T., M.Sc., Ph.D." loading="lazy" />
+              <div>
                 <h3>Kadek Hendrawan Palgunadi, S.T., M.Sc., Ph.D.</h3>
-                <p class="member-role">Lead Advisor &amp; Project Manager</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-expertise">Expertise: Seismologist</p>
-                <div class="member-contact">
-                  <a href="https://www.linkedin.com/in/kadek-hendrawan-palgunadi-b920918a/" target="_blank" rel="noopener" aria-label="LinkedIn - Kadek Hendrawan Palgunadi">
-                    <i class="fab fa-linkedin-in"></i>
-                  </a>
-                </div>
-              </article>
-
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Eki-Komara.jpg" alt="Eki Komara" loading="lazy" />
-                  <span class="member-status advisor" title="Advisor"></span>
-                </div>
-                <h3>Ir. Eki Komara, S.T., M.T.</h3>
-                <p class="member-role">Scientific Advisor</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-expertise">Expertise: Petrophysics &amp; Well Log Analysis</p>
-              </article>
-
-              <article class="member-card">
-                <div class="member-avatar">
-                  <img class="avatar" src="assets/images/team/Widya-Utama.png" alt="Widya Utama" loading="lazy" />
-                  <span class="member-status advisor" title="Advisor"></span>
-                </div>
-                <h3>Dr. Ir. Widya Utama, DEA., IPU., ASEAN Eng.</h3>
-                <p class="member-role">Scientific Advisor</p>
-                <p class="member-affiliation">Geophysical Engineering, ITS</p>
-                <p class="member-expertise">Expertise: Geophysics &amp; Engineering</p>
-              </article>
+                <p class="lead-role">Co-Founder and lead developer</p>
+                <p>Geophysical Engineering, ITS</p>
+                <div class="links"><a href="https://www.linkedin.com/in/kadek-hendrawan-palgunadi-b920918a/" target="_blank" rel="noopener" aria-label="LinkedIn, Kadek Hendrawan Palgunadi, S.T., M.Sc., Ph.D.">LinkedIn</a></div>
+              </div>
+            </article>
+            <div class="people">
+            <article class="person reveal">
+              <img src="assets/images/team/Darian.jpeg" alt="Darian Syafadhlin Wiriokusumo" loading="lazy" />
+              <h3>Darian Syafadhlin Wiriokusumo</h3>
+              <p>Research Engineer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <div class="links"><a href="https://www.linkedin.com/in/dariansyafw" target="_blank" rel="noopener" aria-label="LinkedIn, Darian Syafadhlin Wiriokusumo">LinkedIn</a><a href="https://github.com/dariansyafw" target="_blank" rel="noopener" aria-label="GitHub, Darian Syafadhlin Wiriokusumo">GitHub</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Fauzan.jpeg" alt="Muhammad Vyandra Fauzan Azhima" loading="lazy" />
+              <h3>Muhammad Vyandra Fauzan Azhima</h3>
+              <p>Research Engineer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <div class="links"><a href="https://www.linkedin.com/in/vyandrafauzan/" target="_blank" rel="noopener" aria-label="LinkedIn, Muhammad Vyandra Fauzan Azhima">LinkedIn</a><a href="https://github.com/pauuuujan25" target="_blank" rel="noopener" aria-label="GitHub, Muhammad Vyandra Fauzan Azhima">GitHub</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Zechryan.jpeg" alt="Zechrya Mezantika Zufran" loading="lazy" />
+              <h3>Zechrya Mezantika Zufran</h3>
+              <p>Research Engineer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <div class="links"><a href="https://www.linkedin.com/in/zechryamz" target="_blank" rel="noopener" aria-label="LinkedIn, Zechrya Mezantika Zufran">LinkedIn</a><a href="https://github.com/zechrya" target="_blank" rel="noopener" aria-label="GitHub, Zechrya Mezantika Zufran">GitHub</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Reyja.jpeg" alt="Reyja Akbar Kertadiwangsa" loading="lazy" />
+              <h3>Reyja Akbar Kertadiwangsa</h3>
+              <p>Research Engineer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <div class="links"><a href="https://www.linkedin.com/in/reyjaakbark" target="_blank" rel="noopener" aria-label="LinkedIn, Reyja Akbar Kertadiwangsa">LinkedIn</a><a href="https://github.com/chikentutut" target="_blank" rel="noopener" aria-label="GitHub, Reyja Akbar Kertadiwangsa">GitHub</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Tono.jpeg" alt="Antonius Hardiantono Karurukan" loading="lazy" />
+              <h3>Antonius Hardiantono Karurukan</h3>
+              <p>Research Engineer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <div class="links"><a href="https://www.linkedin.com/in/antoniushk/" target="_blank" rel="noopener" aria-label="LinkedIn, Antonius Hardiantono Karurukan">LinkedIn</a><a href="https://github.com/antoniushk" target="_blank" rel="noopener" aria-label="GitHub, Antonius Hardiantono Karurukan">GitHub</a></div>
+            </article>
             </div>
           </div>
 
-          <!-- Partners -->
-          <div class="tab-pane" id="partners">
-            <h2 class="pane-title">Partners &amp; support</h2>
-            <p class="tab-intro">LithoQuant is built with the help of institutions that believe in better tools.</p>
-            <div class="partners-grid">
-              <article class="partner-card">
-                <div class="partner-logo">
-                  <img src="assets/images/partners/tecrube.png" alt="Tecrube Foundation logo" loading="lazy" />
-                </div>
+          <div class="panel" id="p-advisors" role="tabpanel" hidden>
+            <p class="panel-intro">Experts guiding development and research direction.</p>
+            <div class="people">
+            <article class="person reveal">
+              <img src="assets/images/team/Kadek.jpeg" alt="Kadek Hendrawan Palgunadi, S.T., M.Sc., Ph.D." loading="lazy" />
+              <h3>Kadek Hendrawan Palgunadi, S.T., M.Sc., Ph.D.</h3>
+              <p>Co-Founder and Scientific Advisor</p>
+              <p>Software Development, Geophysicist, Geomechanics</p>
+              <div class="links"><a href="https://www.linkedin.com/in/kadek-hendrawan-palgunadi-b920918a/" target="_blank" rel="noopener" aria-label="LinkedIn, Kadek Hendrawan Palgunadi, S.T., M.Sc., Ph.D.">LinkedIn</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Eki-Komara.jpg" alt="Ir. Eki Komara, S.T., M.T." loading="lazy" />
+              <h3>Ir. Eki Komara, S.T., M.T.</h3>
+              <p>Scientific Advisor</p>
+              <p>Geophysicist</p>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Widya-Utama.png" alt="Dr. Ir. Widya Utama, DEA., IPU., ASEAN Eng." loading="lazy" />
+              <h3>Dr. Ir. Widya Utama, DEA., IPU., ASEAN Eng.</h3>
+              <p>Scientific Advisor</p>
+              <p>Petrophysicist, Rock Physics</p>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Firman-Syaifuddin.jpg" alt="Dr. Ir. Firman Syaifuddin, S.Si., M.T." loading="lazy" />
+              <h3>Dr. Ir. Firman Syaifuddin, S.Si., M.T.</h3>
+              <p>Scientific Advisor</p>
+              <p>Geophysicist</p>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Mulif-Luthfy-Sholih.jpg" alt="Ir. Mu’lif Luthfy Sholih, S.T., M.Eng." loading="lazy" />
+              <h3>Ir. Mu’lif Luthfy Sholih, S.T., M.Eng.</h3>
+              <p>Scientific Advisor</p>
+              <p>Petroleum Geologist</p>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Nita-Ariyanti.jpg" alt="Ir. Nita Ariyanti, S.T., M.Eng." loading="lazy" />
+              <h3>Ir. Nita Ariyanti, S.T., M.Eng.</h3>
+              <p>Scientific Advisor</p>
+              <p>Petroleum Geologist</p>
+            </article>
+            </div>
+          </div>
+
+          <div class="panel" id="p-past" role="tabpanel" hidden>
+            <p class="panel-intro">We are grateful to everyone who helped shape LithoQuant along the way.</p>
+            <div class="people">
+            <article class="person reveal">
+              <img src="assets/images/team/Ulin.png" alt="M Ulin Nuha Abduh" loading="lazy" />
+              <h3>M Ulin Nuha Abduh</h3>
+              <p>Developer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <p>September 2024 to December 2025</p><div class="links"><a href="https://www.linkedin.com/in/mulinnuhaabduh/" target="_blank" rel="noopener" aria-label="LinkedIn, M Ulin Nuha Abduh">LinkedIn</a><a href="https://mulinuhaabduh.vercel.app/" target="_blank" rel="noopener" aria-label="Website, M Ulin Nuha Abduh">Website</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Nasrul.png" alt="M Abdul Aziz Nashrullah" loading="lazy" />
+              <h3>M Abdul Aziz Nashrullah</h3>
+              <p>Developer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <p>September 2024 to December 2025</p><div class="links"><a href="https://www.linkedin.com/in/m-abdul-aziz-nashrullah-1207171a9/" target="_blank" rel="noopener" aria-label="LinkedIn, M Abdul Aziz Nashrullah">LinkedIn</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Hisyam.jpeg" alt="Muhammad Naufal Hisyam" loading="lazy" />
+              <h3>Muhammad Naufal Hisyam</h3>
+              <p>Developer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <p>September 2024 to December 2025</p><div class="links"><a href="https://www.linkedin.com/in/muhammadnaufalhisyam/" target="_blank" rel="noopener" aria-label="LinkedIn, Muhammad Naufal Hisyam">LinkedIn</a></div>
+            </article>
+            <article class="person reveal">
+              <img src="assets/images/team/Bram.jpeg" alt="Bram Gamaliel Sitompul" loading="lazy" />
+              <h3>Bram Gamaliel Sitompul</h3>
+              <p>Developer</p>
+              <p>Geophysical Engineering, ITS</p>
+              <p>September 2024 to December 2025</p><div class="links"><a href="https://www.linkedin.com/in/bramsitompul/" target="_blank" rel="noopener" aria-label="LinkedIn, Bram Gamaliel Sitompul">LinkedIn</a></div>
+            </article>
+            </div>
+          </div>
+
+          <div class="panel" id="p-partners" role="tabpanel" hidden>
+            <div class="partner">
+              <img src="assets/images/partners/tecrube.png" alt="Tecrube Foundation logo" loading="lazy" />
+              <div>
                 <h3>Tecrube Foundation</h3>
-                <p class="partner-role">Supporting Partner</p>
-                <p>
-                  Tecrube Foundation supports LithoQuant development by providing resources,
-                  guidance, and infrastructure to advance petrophysical analysis tools for
-                  education and research.
-                </p>
-              </article>
+                <p class="note" style="margin: 0 0 10px">Supporting partner</p>
+                <p>Tecrube Foundation supports LithoQuant development with resources, guidance and infrastructure for petrophysical analysis tools in education and research.</p>
+              </div>
             </div>
-            <div class="acknowledge">
-              <p>
-                <i class="fas fa-hands-holding-circle"></i>
-                LithoQuant is developed with support from Institut Teknologi Sepuluh Nopember
-                through the Geophysical Engineering program. We thank all partners, advisors,
-                and contributors for their valuable support and guidance.
-              </p>
+            <div class="partner" style="margin-top: clamp(40px, 5vw, 60px)">
+              <img src="assets/images/partners/logo-gda.png" alt="GDA Consulting logo" loading="lazy" />
+              <div>
+                <h3>GDA Consulting</h3>
+                <p class="note" style="margin: 0 0 10px">Industry partner, Jakarta</p>
+                <p>GDA Consulting is a geological consulting firm with more than 20 years of experience in geoscience surveys and studies, rock and mineral laboratory work, geoscience training, and geology and geophysics professional services.</p>
+                <p style="margin-top: 10px"><a class="more" href="https://gda.co.id/" target="_blank" rel="noopener">Visit gda.co.id</a></p>
+              </div>
             </div>
+            <div class="people" style="margin-top: clamp(50px, 6vw, 70px)">
+            <article class="person reveal">
+              <img src="assets/images/team/Omar.jpeg" alt="Omar Abdul Jabar" loading="lazy" />
+              <h3>Omar Abdul Jabar</h3>
+              <p>Co-Founder and partner</p>
+              <p>Developer, September 2024 to May 2025</p><div class="links"><a href="https://www.linkedin.com/in/omar-abdul-jabar-b63559249/" target="_blank" rel="noopener" aria-label="LinkedIn, Omar Abdul Jabar">LinkedIn</a></div>
+            </article>
+            </div>
+            <p class="thanks">LithoQuant is developed with support from Institut Teknologi Sepuluh Nopember through the Geophysical Engineering program. We thank every partner, advisor and contributor for their support and guidance.</p>
           </div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <div class="container">
-        <div class="footer-content">
-          <div class="footer-brand">
-            <a class="logo" href="index.html" aria-label="LithoQuant home">
-              <img class="logo-badge" src="assets/images/branding/icons.svg" alt="" />
-              <span>
-                <span class="logo-word">Litho<b>Quant</b></span>
-                <span class="logo-tag">Petrophysics · Quantified</span>
-              </span>
-            </a>
-            <p>Educational and commercial petrophysical analysis software. From LAS to decision in minutes.</p>
-            <div class="social-links">
-              <a href="#" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-              <a href="mailto:kadek.palgunadi@its.ac.id" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            </div>
-          </div>
-          <div class="footer-section">
+      <div class="wrap-wide">
+        <div class="footer-cols">
+          <div>
             <h4>Explore</h4>
             <ul>
-              <li><a href="index.html#features">Features</a></li>
-              <li><a href="index.html#showcase">Showcase</a></li>
-              <li><a href="gallery.html">Gallery</a></li>
-              <li><a href="news.html">News</a></li>
-              <li><a href="developer.html">Developer</a></li>
+              <li><a href="index.html#petrophysics">Petrophysics</a></li>
+              <li><a href="index.html#geomechanics">Geomechanics</a></li>
+              <li><a href="index.html#gas">Mud Gas</a></li>
+              <li><a href="index.html#seismic">Rock Physics and Seismic</a></li>
+              <li><a href="index.html#ml">Machine Learning</a></li>
+              <li><a href="index.html#agent">AI Agent</a></li>
             </ul>
           </div>
-          <div class="footer-section">
-            <h4>Get started</h4>
+          <div>
+            <h4>Get LithoQuant</h4>
             <ul>
-              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Demo LithoQuant">Request demo</a></li>
-              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=Request Trial LithoQuant">30-day trial</a></li>
-              <li><a href="index.html#licensing">Licensing</a></li>
-              <li><a href="index.html#about">About</a></li>
+              <li><a href="index.html#editions">Editions</a></li>
+              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20demo%20request">Request a demo</a></li>
+              <li><a href="mailto:kadek.palgunadi@its.ac.id?subject=LithoQuant%20trial">30-day trial</a></li>
             </ul>
           </div>
-          <div class="footer-section">
+          <div>
+            <h4>About</h4>
+            <ul>
+              <li><a href="news.html">Newsroom</a></li>
+              <li><a href="gallery.html">Gallery</a></li>
+              <li><a href="developer.html">Team</a></li>
+            </ul>
+          </div>
+          <div>
             <h4>Contact</h4>
-            <ul class="footer-contact">
-              <li>
-                <i class="fas fa-envelope"></i>
-                <a href="mailto:kadek.palgunadi@its.ac.id">kadek.palgunadi@its.ac.id</a>
-              </li>
-              <li>
-                <i class="fas fa-university"></i>
-                <span>Geophysical Engineering, ITS, Surabaya</span>
-              </li>
+            <ul>
+              <li><a href="mailto:kadek.palgunadi@its.ac.id">kadek.palgunadi@its.ac.id</a></li>
+              <li>Geophysical Engineering, ITS, Surabaya</li>
+              <li><a href="https://www.linkedin.com/company/lithoquant/" target="_blank" rel="noopener">LinkedIn</a></li>
             </ul>
           </div>
         </div>
-        <div class="footer-bottom">
-          <p>&copy; 2024-2026 LithoQuant. All rights reserved.</p>
-          <span class="fb-tagline"><i class="fas fa-arrow-up"></i> From well logs to trusted decisions</span>
+        <div class="footer-base">
+          <span>Copyright &copy; 2024-2026 LithoQuant. All rights reserved.</span>
+          <span>Institut Teknologi Sepuluh Nopember, Surabaya, Indonesia</span>
         </div>
       </div>
     </footer>
 
-    <button id="back-to-top" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
-    <div class="comfort-bar">
-      <button id="comfort-toggle" class="comfort-btn" aria-pressed="false" aria-label="Reduce motion" title="Reduce motion">
-        <i class="fas fa-leaf" aria-hidden="true"></i> <span>Reduce motion</span>
-      </button>
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" aria-hidden="true">
+      <button class="lightbox-close" type="button" aria-label="Close preview">&times;</button>
+      <img alt="" />
     </div>
 
-    <script src="assets/js/script.js?v=20261027-ui2"></script>
+    <script src="assets/js/site.js?v=20261212"></script>
   </body>
 </html>
