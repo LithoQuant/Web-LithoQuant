@@ -11,7 +11,7 @@ full-width screenshots from the current release, two short films, and plain sect
 petrophysics, geomechanics, rock physics and seismic, machine learning, the AI agent,
 what's new, and editions.
 
-![LithoQuant 2.2.3 main window](assets/images/app/hero.jpg)
+![LithoQuant 2.3.0 main window](assets/images/app/hero.jpg)
 
 ## Preview
 
@@ -60,8 +60,9 @@ Everything in `assets/images/app/` comes from the application itself, not from m
 | `hero.jpg`, `film.mp4`, `film-poster.jpg` | `scripts/capture/shoot_main.py`: the Teapot Dome well 62-TpX-11 project opened in the current build |
 | `agent-film.mp4`, `agent-film-poster.jpg` | `scripts/capture/record_agent_film.py` then `render_agent_film.py`: a real AI agent session on the WELLGOOD-1 demo well (GR shale lines, then the neutron-density shale point), the agent calling LithoQuant's MCP tools in a thread while the window answers over the live link |
 | `slides/geo`, `slides/rp`, `slides/tie` | the Geomechanics, Rock Physics and well tie capture scripts in the marketing folder, run on the current build through `scripts/capture/run_marketing_capture.py` (it answers the project unit question); Image Log, Model to Logs, Facies Probability, EEI and the synthetic seismogram come from the user manual figures |
-| `slides/gas` | `scripts/capture/shoot_gwd.py`: the GWD window on a field well's mud gas record (`GASFILE`, the well renamed WELL-A) |
+| `slides/gas` | `scripts/capture/shoot_gwd.py`: every page of the GWD window on a field well's mud gas record (`GASFILE`, the well renamed WELL-A), with two zones of interest set on the richest gas. Normalised Gas, Recycled Gas and Drilling Energy stay empty on this well (no flow, ROP or inlet channels), so they are not on the site |
 | `agent-pick.jpg`, `agent-confirm.jpg` | the user manual's agent pick script, re-run on the current build |
+| `pickett.jpg` | `scripts/capture/shoot_pickett.py`: the Pickett page on WELLGOOD-1 with the Rw, m and n handles |
 | the other screenshots | the user manual figures (`docs/user_manual/images/` in the LithoQuant repository), captured from the current UI |
 
 When the UI changes, re-run the scripts. They need the LithoQuant repository and the

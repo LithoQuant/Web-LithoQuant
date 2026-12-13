@@ -20,13 +20,13 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" />
-    <link rel="stylesheet" href="assets/css/site.css?v=20261212" />
+    <link rel="stylesheet" href="assets/css/site.css?v=20261213" />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "LithoQuant",
-        "softwareVersion": "2.2.3",
+        "softwareVersion": "2.3.0",
         "applicationCategory": "Scientific Software",
         "operatingSystem": "Windows, macOS, Linux",
         "description": "Desktop application for well log interpretation: petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent."
@@ -59,7 +59,7 @@
 
     <div class="lnav" id="lnav">
       <div class="wrap-wide lnav-inner">
-        <a class="lnav-title" href="#top">LithoQuant 2.2</a>
+        <a class="lnav-title" href="#top">LithoQuant 2.3</a>
         <div class="lnav-right">
           <ul class="lnav-links">
             <li><a href="#film">Film</a></li>
@@ -79,7 +79,7 @@
       <!-- Hero -->
       <section class="hero" id="top">
         <div class="wrap">
-          <span class="eyebrow reveal">New in 2.2</span>
+          <span class="eyebrow reveal">New in 2.3</span>
           <h1 class="display reveal" style="--d: 0.05s">LithoQuant</h1>
           <p class="lede reveal" style="--d: 0.12s">
             From raw logs to a decision. Petrophysics, rock physics, seismic well ties and
@@ -95,7 +95,7 @@
             src="assets/images/app/hero.jpg"
             width="2400"
             height="1357"
-            alt="LithoQuant 2.2.3 main window: the 62-TpX-11 well with gamma ray, resistivity, density and neutron, pay flags, clay volume, porosity, two water saturation models and permeability across the Sand A interval, with the Inspector showing PHIE statistics"
+            alt="LithoQuant 2.3.0 main window: the 62-TpX-11 well with gamma ray, resistivity, density and neutron, pay flags, clay volume, porosity, two water saturation models and permeability across the Sand A interval, with the Inspector showing PHIE statistics"
             fetchpriority="high"
           />
         </figure>
@@ -105,7 +105,7 @@
       <section class="highlights" aria-labelledby="hl-title">
         <div class="wrap-wide highlights-head">
           <h2 class="headline" id="hl-title">Get the highlights.</h2>
-          <a class="more" href="#new">See what's new in 2.2</a>
+          <a class="more" href="#new">See what's new in 2.3</a>
         </div>
         <div class="rail" id="rail" tabindex="0" aria-label="Highlights, scroll sideways">
           <article class="card">
@@ -115,6 +115,13 @@
               physics, the well tie and the mechanical earth model.
             </p>
             <div class="card-media"><img src="assets/images/app/pickett.jpg" alt="Pickett plot page with Rw, m and n handles" loading="lazy" /></div>
+          </article>
+          <article class="card">
+            <p class="card-copy">
+              <strong>Water saturation without resistivity.</strong> Sonic Saturation reads
+              total water saturation from Vp, Vs, density and porosity alone.
+            </p>
+            <div class="card-media"><img src="assets/images/app/sonic-saturation.jpg" alt="Sonic Saturation (Vp-Vs) page with the brine and hydrocarbon trends in the Vp-Vs plane" loading="lazy" /></div>
           </article>
           <article class="card">
             <p class="card-copy">
@@ -149,8 +156,8 @@
           </article>
           <article class="card">
             <p class="card-copy">
-              <strong>An AI agent that asks before it stores.</strong> Ask in plain words.
-              LithoQuant shows every value it would use and waits for your yes.
+              <strong>An AI agent that asks before it stores.</strong> It now runs most of the
+              program, from importing wells to the MEM, and shows every value before your yes.
             </p>
             <div class="card-media"><img src="assets/images/app/agent-pick.jpg" alt="The AI agent's GR clean and shale lines on a histogram in the LithoQuant window" loading="lazy" /></div>
           </article>
@@ -193,7 +200,7 @@
           </button>
         </div>
         <p class="note center wrap" style="margin-top: 18px">
-          Recorded in LithoQuant 2.2.3 on the public Teapot Dome well 62-TpX-11.
+          Recorded in LithoQuant 2.3.0 on the public Teapot Dome well 62-TpX-11.
         </p>
       </section>
 
@@ -212,16 +219,16 @@
           </div>
           <div class="feature-shot reveal">
             <img src="assets/images/app/sonic-saturation.jpg" alt="Sonic Saturation (Vp-Vs) page computing water saturation from DTC, DTS, RHOB and PHIT" loading="lazy" />
-            <p class="note" style="margin-top: 14px">Sonic Saturation (Vp-Vs), arriving in the next update.</p>
+            <p class="note" style="margin-top: 14px">Sonic Saturation (Vp-Vs), new in 2.3.</p>
           </div>
           <div class="points">
             <div class="point reveal">
               <h3>Water saturation without resistivity.</h3>
-              <p>Sonic Saturation reads total water saturation from the Vp-Vs plane, after Omovie (2024, 2025), with fluids from Batzle and Wang.</p>
+              <p>Sonic Saturation reads total water saturation from the Vp-Vs plane, after Omovie (2024, 2025). The Sonic Gas Indicator finds gas sands from the travel time gradient, after Wibowo and Suhendar (2012).</p>
             </div>
             <div class="point reveal" style="--d: 0.06s">
               <h3>Pickett, Hingle and the buckle chart.</h3>
-              <p>Pick Rw and m with handles on the plot. A third handle for n arrives in the next update.</p>
+              <p>Pick Rw, m and n with handles on the plot, and write Swirr from the buckle chart as a curve.</p>
             </div>
             <div class="point reveal" style="--d: 0.12s">
               <h3>Advanced mineral analysis, NMR, formation tests.</h3>
@@ -252,8 +259,8 @@
             <p class="lede reveal" style="--d: 0.08s">
               Overburden, pore pressure, elastic properties, rock strength, stresses and the mud
               weight window, for vertical and deviated wells, carried through to the
-              <strong>planned well and its casing design</strong>. Shale base lines are now drawn
-              and edited directly on the GR and sonic tracks.
+              <strong>planned well and its casing design</strong>. New in 2.3: Hoek-Brown failure,
+              risk against mud weight, thermal and anisotropic stresses, and pressure decline analysis.
             </p>
           </div>
           <img class="shot reveal" style="--d: 0.1s" src="assets/images/app/geomech-nct.jpg" alt="Geomechanics window with the MEM workflow rail and the NCT Editor" loading="lazy" />
@@ -303,7 +310,7 @@
               </figure>
               <figure class="gallery-slide" data-label="Image log" aria-roledescription="slide">
                 <img data-src="assets/images/app/slides/geo/image-log.jpg" alt="Geomechanics window: Image log" decoding="async" />
-                <figcaption hidden><strong>Image log.</strong> Poles, roses and sticks of bedding, fractures and automatic dips from borehole images, new in 2.2.3.</figcaption>
+                <figcaption hidden><strong>Image log.</strong> Poles, roses and sticks of bedding, fractures and automatic dips from borehole images.</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Sand production" aria-roledescription="slide">
                 <img data-src="assets/images/app/slides/geo/sand-production.jpg" alt="Geomechanics window: Sand production" decoding="async" />
@@ -338,22 +345,18 @@
           </div>
           <div class="points cols-4" style="margin-top: clamp(60px, 8vw, 100px)">
             <div class="point reveal">
-              <span class="soon">Next update</span>
               <h3>Hoek-Brown failure.</h3>
               <p>Hoek-Brown and 3D Hoek-Brown on every wall page, with mi per zone or fitted to triaxial core tests.</p>
             </div>
             <div class="point reveal" style="--d: 0.05s">
-              <span class="soon">Next update</span>
               <h3>Risk against mud weight.</h3>
               <p>Probability of collapse, losses and kick from correlated Monte Carlo samples, conditioned on what the well showed.</p>
             </div>
             <div class="point reveal" style="--d: 0.1s">
-              <span class="soon">Next update</span>
               <h3>Thermal and anisotropic stress.</h3>
               <p>Thermal terms for a mud colder or warmer than the rock, and poroelastic stresses for a VTI rock.</p>
             </div>
             <div class="point reveal" style="--d: 0.15s">
-              <span class="soon">Next update</span>
               <h3>Pressure decline analysis.</h3>
               <p>G-function analysis of XLOT, minifrac and DFIT records, with closure picks side by side.</p>
             </div>
@@ -368,44 +371,53 @@
             <span class="eyebrow reveal">Gas while drilling</span>
             <h2 class="headline-sm reveal" id="gas-title">Read the gas the bit brings up.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              Mud gas chromatography from a live feed over TCP, serial or WITSML, or from a file.
-              LithoQuant computes the gas ratios, types the fluid with Haworth, Pixler and more
-              than a dozen plots, and keeps zones of interest beside the logs.
+              Mud gas chromatography from a file, or streamed into the well over TCP, serial,
+              WITS or WITSML. LithoQuant cleans the gas first, then types the fluid with
+              Haworth and Pixler <strong>as published</strong>, gives the GOR after Wright,
+              and keeps zones of interest beside the logs.
             </p>
           </div>
           <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Mud gas, page by page">
             <div class="gallery-stage">
               <figure class="gallery-slide is-active" data-label="Composite log" aria-roledescription="slide">
-                <img src="assets/images/app/slides/gas/composite-log.jpg" loading="lazy" alt="GWD mud gas chromatography window: Gas composite log" decoding="async" />
-                <figcaption hidden><strong>Gas composite log.</strong> C1 to C5, total hydrocarbons and the key ratios down the well, ready for zones of interest.</figcaption>
+                <img src="assets/images/app/slides/gas/composite-log.jpg" loading="lazy" alt="Gas Chromatography window: Composite log" decoding="async" />
+                <figcaption hidden><strong>Composite log.</strong> Gas, ratio and drilling tracks down the well, with the zones of interest shaded.</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Fluid phase" aria-roledescription="slide">
-                <img data-src="assets/images/app/slides/gas/fluid-phase.jpg" alt="GWD mud gas chromatography window: Fluid phase" decoding="async" />
-                <figcaption hidden><strong>Fluid phase.</strong> C1/THC against C1/C2 sorts every sample into dry gas, wet gas, condensate or oil.</figcaption>
+                <img data-src="assets/images/app/slides/gas/fluid-phase.jpg" alt="Gas Chromatography window: Fluid phase" decoding="async" />
+                <figcaption hidden><strong>Fluid phase.</strong> Wetness and C1/THC against C1/C2, every sample coloured by its Haworth class.</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Haworth" aria-roledescription="slide">
-                <img data-src="assets/images/app/slides/gas/haworth.jpg" alt="GWD mud gas chromatography window: Haworth ratios" decoding="async" />
-                <figcaption hidden><strong>Haworth ratios.</strong> Wetness, balance and character down the well, with the bands that separate gas, oil and residual.</figcaption>
+                <img data-src="assets/images/app/slides/gas/haworth.jpg" alt="Gas Chromatography window: Haworth ratios" decoding="async" />
+                <figcaption hidden><strong>Haworth ratios.</strong> Wetness, balance and character against depth, with the rules of Haworth, Sellens and Whittaker (1985). Every limit can be edited.</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Pixler" aria-roledescription="slide">
-                <img data-src="assets/images/app/slides/gas/pixler.jpg" alt="GWD mud gas chromatography window: Pixler plot" decoding="async" />
-                <figcaption hidden><strong>Pixler plot.</strong> C1/C2 to C1/C5 ratio profiles against the productive band.</figcaption>
+                <img data-src="assets/images/app/slides/gas/pixler.jpg" alt="Gas Chromatography window: Pixler plot" decoding="async" />
+                <figcaption hidden><strong>Pixler plot.</strong> C1/C2 to C1/C5 ratio profiles against the productive and non-productive zones of Pixler (1969).</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Fractionation" aria-roledescription="slide">
-                <img data-src="assets/images/app/slides/gas/fractionation.jpg" alt="GWD mud gas chromatography window: Fractionation" decoding="async" />
-                <figcaption hidden><strong>Fractionation.</strong> C1/C3 against C2/C3, coloured by depth, separates dry gas, wet gas and condensate trends.</figcaption>
+                <img data-src="assets/images/app/slides/gas/fractionation.jpg" alt="Gas Chromatography window: Fractionation" decoding="async" />
+                <figcaption hidden><strong>Fractionation.</strong> C1/C3 against C2/C3, coloured by Haworth class or depth, on the cleaned gas.</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Binary plots" aria-roledescription="slide">
-                <img data-src="assets/images/app/slides/gas/binary.jpg" alt="GWD mud gas chromatography window: Binary plots" decoding="async" />
-                <figcaption hidden><strong>Binary plots.</strong> C1 against C2, C2 against C3 and more, with reference ratio lines.</figcaption>
+                <img data-src="assets/images/app/slides/gas/binary.jpg" alt="Gas Chromatography window: Binary plots" decoding="async" />
+                <figcaption hidden><strong>Binary plots.</strong> C1 against C2, C2 against C3, C3 against iC4 and iC4 against nC4, with constant-ratio lines.</figcaption>
               </figure>
-              <figure class="gallery-slide" data-label="Buoyancy" aria-roledescription="slide">
-                <img data-src="assets/images/app/slides/gas/buoyancy.jpg" alt="GWD mud gas chromatography window: Buoyancy" decoding="async" />
-                <figcaption hidden><strong>Buoyancy.</strong> Changes of C1/THC and C1/C2 with depth, read as migration, water washing or a tight seal.</figcaption>
+              <figure class="gallery-slide" data-label="Ternary" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/ternary.jpg" alt="Gas Chromatography window: Ternary plots" decoding="async" />
+                <figcaption hidden><strong>Ternary plots.</strong> C1, C2+C3 and C4+C5, coloured by depth, with C2, C3, C4+C5 and N2 with the air removed against CO2 one click away.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Ratio gradients" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/ratio-gradients.jpg" alt="Gas Chromatography window: Ratio gradients" decoding="async" />
+                <figcaption hidden><strong>Ratio gradients.</strong> How C1/C3, C2/C3 and C1/C2 change with depth over a window, with samples within two standard errors of zero hidden.</figcaption>
+              </figure>
+              <figure class="gallery-slide" data-label="Zones of interest" aria-roledescription="slide">
+                <img data-src="assets/images/app/slides/gas/spider.jpg" alt="Gas Chromatography window: Zones of interest on the Spider page" decoding="async" />
+                <figcaption hidden><strong>Zones of interest.</strong> Each zone's Haworth and Pixler class mix, gas share and data quality, and the terms of a house score that says it is not a published method.</figcaption>
               </figure>
             </div>
             <div class="gallery-meta">
-              <p class="gallery-caption"><strong>Gas composite log.</strong> C1 to C5, total hydrocarbons and the key ratios down the well, ready for zones of interest.</p>
+              <p class="gallery-caption"><strong>Composite log.</strong> Gas, ratio and drilling tracks down the well, with the zones of interest shaded.</p>
               <div class="gallery-controls">
                 <button class="round-btn" type="button" data-prev aria-label="Previous screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 3 5 8l5 5" /></svg></button>
                 <button class="round-btn gallery-toggle" type="button" aria-label="Pause slideshow"><svg class="i-play" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M4 2.5v11l9-5.5z" /></svg><svg class="i-pause" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3.5 2h3v12h-3zM9.5 2h3v12h-3z" /></svg></button>
@@ -414,7 +426,25 @@
             </div>
             <div class="gallery-tabs" role="tablist" aria-label="Screens"></div>
           </div>
-          <p class="data-note">Shown on 2,400 ft of a field well's mud gas record, C1 to C10 with the logs. Well name withheld.</p>
+          <div class="points cols-4" style="margin-top: clamp(60px, 8vw, 100px)">
+            <div class="point reveal">
+              <h3>Only gas worth reading.</h3>
+              <p>Detection limit, background, recycled gas, bit-generated gas and extraction efficiency are handled before any ratio is classed.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.05s">
+              <h3>Drilling in its own units.</h3>
+              <p>Mechanical specific energy after Teale (1965), and gas normalised for flow, drill rate and hole size.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.1s">
+              <h3>GOR from the mud gas.</h3>
+              <p>AMG composition and the Wright GOR with quality flags, or a GOR model trained on your PVT samples.</p>
+            </div>
+            <div class="point reveal" style="--d: 0.15s">
+              <h3>Zones that say what they rest on.</h3>
+              <p>Each zone of interest leads with the published results. A zone without enough gas reads "Insufficient data".</p>
+            </div>
+          </div>
+          <p class="data-note">Shown on a field well's mud gas record, C1 to C8 with the logs. Well name withheld.</p>
         </div>
       </section>
 
@@ -427,7 +457,7 @@
           </div>
           <div class="head-block subhead" style="margin-top: clamp(50px, 6vw, 80px)">
             <h3 class="headline-sm reveal">Rock Physics.</h3>
-            <p class="lede reveal" style="--d: 0.06s">Elastic attributes, rock physics templates, Gassmann substitution, facies probability and the EEI χ scan, calibrated to the well.</p>
+            <p class="lede reveal" style="--d: 0.06s">Elastic attributes, rock physics templates, Gassmann substitution, facies probability and the EEI χ scan, calibrated to the well. Each page now offers its results to the others, and the rock can follow Model to Logs zone by zone.</p>
           </div>
           <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Rock Physics, page by page">
             <div class="gallery-stage">
@@ -480,7 +510,7 @@
           </div>
           <div class="head-block subhead">
             <h3 class="headline-sm reveal">Seismic Well Tie.</h3>
-            <p class="lede reveal" style="--d: 0.06s">Check-shot correction, wavelet extraction, shift, phase and stretch. Angle synthetics with Zoeppritz, Aki-Richards or Shuey arrive in the next update.</p>
+            <p class="lede reveal" style="--d: 0.06s">Check-shot correction, wavelet extraction, shift, phase and stretch. New in 2.3: angle and angle-stack synthetics with Zoeppritz, Aki-Richards or Shuey, so near, mid and far stacks are each tied with their own wavelet.</p>
           </div>
           <div class="gallery reveal" data-gallery aria-roledescription="carousel" aria-label="Seismic Well Tie, page by page">
             <div class="gallery-stage">
@@ -494,11 +524,11 @@
               </figure>
               <figure class="gallery-slide" data-label="Wavelet Manager" aria-roledescription="slide">
                 <img data-src="assets/images/app/slides/tie/wavelet-manager.jpg" alt="Seismic Well Tie: Wavelet Manager" decoding="async" />
-                <figcaption hidden><strong>Wavelet Manager.</strong> Every wavelet in the project with its amplitude and phase spectra, side by side.</figcaption>
+                <figcaption hidden><strong>Wavelet Manager.</strong> Every wavelet in the project with its amplitude and phase spectra, side by side. Average wavelets from several wells, rotate the phase or remove the delay.</figcaption>
               </figure>
               <figure class="gallery-slide" data-label="Statistical wavelet" aria-roledescription="slide">
                 <img data-src="assets/images/app/slides/tie/wavelet-statistical.jpg" alt="Seismic Well Tie: Statistical wavelet" decoding="async" />
-                <figcaption hidden><strong>Statistical wavelet.</strong> Extract a wavelet from the volume between two horizons, at zero or constant phase.</figcaption>
+                <figcaption hidden><strong>Statistical wavelet.</strong> Extract a wavelet from the traces around the well, in the correlation window, a constant window or between two horizons.</figcaption>
               </figure>
             </div>
             <div class="gallery-meta">
@@ -534,7 +564,7 @@
       <section class="section bg-2" id="ml" aria-labelledby="ml-title">
         <div class="wrap-wide split flip">
           <div class="split-copy">
-            <span class="soon reveal">Next update, full edition</span>
+            <span class="eyebrow reveal">Machine learning, full edition</span>
             <h2 class="headline-sm reveal" id="ml-title">Machine learning that shows its work.</h2>
             <p class="lede reveal" style="--d: 0.08s">
               One workspace to classify lithology, reconstruct missing logs, cluster
@@ -576,7 +606,9 @@
             <p class="lede reveal" style="--d: 0.08s">
               LithoQuant comes with an agent server that lets any AI assistant supporting the
               Model Context Protocol open your projects and run the same calculations you do,
-              <strong>including a model running offline on your own computer</strong>.
+              <strong>including a model running offline on your own computer</strong>. In 2.3 it
+              reaches most of the program: importing wells, the petrophysics pages, the MEM,
+              rock physics, well ties and the mud gas window.
             </p>
           </div>
 
@@ -597,7 +629,7 @@
             </button>
           </div>
           <p class="note center" style="margin-top: 18px">
-            A real session, recorded in LithoQuant 2.2.3: the shale line picked on the GR histogram, then the
+            A real session, recorded in LithoQuant 2.3.0: the shale line picked on the GR histogram, then the
             shale point on the neutron-density crossplot. The agent calls LithoQuant's MCP tools and the window
             answers through the local link. Conversation on the left, the LithoQuant window on the right.
           </p>
@@ -631,7 +663,7 @@
           </div>
           <p class="note center" style="margin-top: 22px">
             Example conversations. The values and the two windows come from real runs on the
-            demo wells in LithoQuant 2.2.3.
+            demo wells in LithoQuant 2.3.0.
           </p>
 
           <div class="promises">
@@ -655,34 +687,34 @@
       <section class="section" id="new" aria-labelledby="new-title">
         <div class="wrap">
           <div class="head-block">
-            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 2.2.</h2>
+            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 2.3.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              Version 2.2.3 shipped on 10 December 2026. The next update is already well along.
+              Version 2.3.0 shipped on 13 December 2026. Projects saved by 2.2.3 open unchanged.
             </p>
           </div>
           <div class="news-cols">
             <div class="news-col reveal">
-              <h3>Available now</h3>
-              <p class="note">LithoQuant 2.2.3, released 10 December 2026.</p>
+              <h3>New modules and pages</h3>
+              <p class="note">LithoQuant 2.3.0, released 13 December 2026.</p>
               <ul class="changes">
-                <li><strong>Shale base lines on the NCT tracks</strong><span>Segments that slope, drawn and dragged on the GR and log tracks, with Undo for every edit.</span></li>
-                <li><strong>Image Log page in Geomechanics</strong><span>Borehole images with breakout and induced-fracture picking inside the MEM workflow.</span></li>
-                <li><strong>Rock physics, eleven requests answered</strong><span>New rock models, Model to Logs and Model QC, Predict Logs, Facies Probability and the EEI chi scan.</span></li>
-                <li><strong>Undo for calculations and deletions</strong><span>A calculation's curves come back out in one Edit, Undo step named after the page.</span></li>
-                <li><strong>Edit a recorded workflow</strong><span>Change a step's values before you replay it on other wells.</span></li>
-                <li><strong>AI agent window link</strong><span>Pick GR lines, Rw and the neutron-density points in the window, then confirm.</span></li>
+                <li><strong>Machine Learning workspace</strong><span>Lithology on boosted trees, LightGBM and XGBoost, log reconstruction with P10 to P90 bands, electrofacies, core properties and ONNX models from the AI Lab, in the full edition.</span></li>
+                <li><strong>Sonic Saturation and Sonic Gas Indicator</strong><span>Water saturation from Vp-Vs with no resistivity, and gas sands from the travel time gradient.</span></li>
+                <li><strong>Multivariate Outliers</strong><span>Robust Mahalanobis distance, Isolation Forest or LOF, one rock type at a time.</span></li>
+                <li><strong>Geomechanics, remaining MEM stages</strong><span>Hoek-Brown, risk against mud weight, thermal and VTI stresses, weak bedding planes, the osmotic term and pressure decline analysis.</span></li>
+                <li><strong>Angle synthetics in the well tie</strong><span>Zoeppritz, Aki-Richards or Shuey, one wavelet per stack, and a Wavelet Manager that averages and rotates.</span></li>
+                <li><strong>The agent runs most of the program</strong><span>Import LAS, DLIS, CSV and Excel, build the MEM, run rock physics, tie wells and read the mud gas, each value confirmed with you.</span></li>
               </ul>
             </div>
             <div class="news-col reveal" style="--d: 0.08s">
-              <h3>Next update</h3>
-              <p class="note">In development. Ask us for early access.</p>
+              <h3>Reworked and faster</h3>
+              <p class="note">Also in 2.3.0.</p>
               <ul class="changes">
-                <li><strong>Machine Learning workspace</strong><span>Lithology, reconstruction, electrofacies, core properties and ONNX models, in the full edition.</span></li>
-                <li><strong>Sonic Saturation and Sonic Gas Indicator</strong><span>Water saturation from Vp-Vs, and gas sands from the travel time gradient.</span></li>
-                <li><strong>Multivariate Outliers</strong><span>Robust Mahalanobis distance, Isolation Forest or LOF, one rock type at a time.</span></li>
-                <li><strong>Geomechanics, remaining MEM stages</strong><span>Hoek-Brown, QRA risk, thermal and VTI stresses, weak bedding planes and pressure decline analysis.</span></li>
+                <li><strong>Gas while drilling, as published</strong><span>Haworth and Pixler follow their papers, the gas is cleaned before it is classed, and the GOR follows Wright.</span></li>
                 <li><strong>Calculations in the background</strong><span>Long runs work in their own window while you keep using the rest of LithoQuant.</span></li>
-                <li><strong>The agent runs most of the program</strong><span>Import DLIS, CSV and Excel, build the MEM, run rock physics and tie wells, all confirmed with you.</span></li>
+                <li><strong>Pick n on the Pickett plot</strong><span>A third handle on the Sw = 50 % line sets the saturation exponent.</span></li>
+                <li><strong>Projects with many wells</strong><span>The data tree stays quick at thousands of wells, and a three-step workflow replays over 1,000 wells in 23 seconds.</span></li>
+                <li><strong>Cleaner LAS round trips</strong><span>Curves without a unit keep their name, and exports carry the well's location and its own parameters.</span></li>
+                <li><strong>Two editions, two installers</strong><span>LithoQuant, and LithoQuant Full with Machine Learning and the AI agent. Either installs over the other.</span></li>
               </ul>
             </div>
           </div>
@@ -796,8 +828,8 @@
     <footer class="footer">
       <div class="wrap-wide">
         <p class="footer-note">
-          Screenshots and films were captured from LithoQuant 2.2.3 and its current development
-          build. Features marked "Next update" are in development and may change before release.
+          Screenshots and films were captured from LithoQuant 2.3.0, on demo wells, the public
+          Teapot Dome well 62-TpX-11 and a field well whose name is withheld.
         </p>
         <div class="footer-cols">
           <div>
@@ -848,6 +880,6 @@
       <img alt="" />
     </div>
 
-    <script src="assets/js/site.js?v=20261212"></script>
+    <script src="assets/js/site.js?v=20261213"></script>
   </body>
 </html>

@@ -48,16 +48,37 @@ for logical, key in (("C1", "C1"), ("C2", "C2"), ("C3", "C3"), ("nC4", "C4"), ("
     if key in cols: m[logical] = cols[key]
 dlg.engine.set_column_map(m); pump(60)
 print("status", dlg._status.text(), flush=True)
+# Two zones of interest on the richest gas, so the ZOI table, the Spider page and
+# the composite log have something to show (15 m windows of highest median THC).
+import numpy as np
+eng = dlg.engine
+dep = np.asarray(eng._source_df[eng.column_map.get("MD") or eng._depth_col], float)
+thc = np.asarray(eng.derived.get("THC"), float)
+win, picks = 15.0, []
+order = np.argsort(np.nan_to_num(thc, nan=-1))[::-1]
+for i in order:
+    top = dep[i] - win / 2
+    if all(abs(top - t) > 3 * win for t in picks) and np.isfinite(thc[i]):
+        picks.append(top)
+    if len(picks) == 2: break
+for k, top in enumerate(sorted(picks)):
+    eng.add_zoi(f"ZOI-{k + 1}", float(top), float(top + win))
+pump(60); print("zois", [(z.name, z.top_depth, z.bottom_depth) for z in eng.zois], flush=True)
+try:
+    dlg._zoi_mgr._table.selectRow(0); pump(30)
+except Exception as e:
+    print("select", e)
 from matplotlib.backends.backend_qt5agg import FigureCanvasQTAgg
 def shoot(slug):
     pump(40)
     for cv in dlg.findChildren(FigureCanvasQTAgg):
         if cv.isVisible(): cv.draw()
     pump(20); dlg.grab().save(str(OUT / f"{slug}.png")); print("saved", slug, flush=True)
-for i in range(dlg._tabs.count()):
-    dlg._tabs.setCurrentIndex(i); pump(60)
+import re
+for i, (label, _desc) in enumerate(dlg._page_info):
+    dlg._nav.set_current(i); dlg._content_stack.setCurrentIndex(i); pump(60)
     try:
-        shoot(f"{i + 1:02d}_" + dlg._tabs.tabText(i).lower().replace(" / ", "_").replace(" ", "_"))
+        shoot(f"{i + 1:02d}_" + re.sub(r"[^a-z0-9]+", "_", label.lower()).strip("_"))
     except Exception as e:
         print("failed", i, e, flush=True)
 mw.grab().save(str(OUT / "main.png"))
