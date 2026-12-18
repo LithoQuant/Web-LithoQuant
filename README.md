@@ -92,7 +92,7 @@ Use the LithoQuant Python environment (`conda activate litho`) for the capture s
 * **Features still in development** carry a small "Next update" label (`<span class="soon">`).
   Move an item from "Next update" to "Available now" in the What's New section when it ships.
 * **On each release** set `latest_version` (and `released`) in `version.json`. The application's
-  Help ▸ Check for Updates and its check at start read `https://update.lithoquant.com/version.json`
+  Help ▸ Check for Updates and its check at start read `https://www.lithoquant.com/version.json`
   and offer the update when `latest_version` is newer than the running build. `download_url` and
   `notes_url` are the links shown in its dialog. `vercel.json` caches the file for 5 minutes only.
 * **Add a news story:** copy an `<article class="story">` block in `news.html`.

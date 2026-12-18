@@ -26,7 +26,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "LithoQuant",
-        "softwareVersion": "2.3.0",
+        "softwareVersion": "3.0.1",
         "applicationCategory": "Scientific Software",
         "operatingSystem": "Windows, macOS, Linux",
         "description": "Desktop application for well log interpretation: petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent."
@@ -59,7 +59,7 @@
 
     <div class="lnav" id="lnav">
       <div class="wrap-wide lnav-inner">
-        <a class="lnav-title" href="#top">LithoQuant 2.3</a>
+        <a class="lnav-title" href="#top">LithoQuant 3.0</a>
         <div class="lnav-right">
           <ul class="lnav-links">
             <li><a href="#film">Film</a></li>
@@ -79,7 +79,7 @@
       <!-- Hero -->
       <section class="hero" id="top">
         <div class="wrap">
-          <span class="eyebrow reveal">New in 2.3</span>
+          <span class="eyebrow reveal">New in 3.0</span>
           <h1 class="display reveal" style="--d: 0.05s">LithoQuant</h1>
           <p class="lede reveal" style="--d: 0.12s">
             From raw logs to a decision. Petrophysics, rock physics, seismic well ties and
@@ -105,7 +105,7 @@
       <section class="highlights" aria-labelledby="hl-title">
         <div class="wrap-wide highlights-head">
           <h2 class="headline" id="hl-title">Get the highlights.</h2>
-          <a class="more" href="#new">See what's new in 2.3</a>
+          <a class="more" href="#new">See what's new in 3.0</a>
         </div>
         <div class="rail" id="rail" tabindex="0" aria-label="Highlights, scroll sideways">
           <article class="card">
@@ -687,34 +687,48 @@
       <section class="section" id="new" aria-labelledby="new-title">
         <div class="wrap">
           <div class="head-block">
-            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 2.3.</h2>
+            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 3.0.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              Version 2.3.0 shipped on 13 December 2026. Projects saved by 2.2.3 open unchanged.
+              Version 3.0.1 shipped on 18 December 2026. Projects saved by 2.3.0 open unchanged,
+              and a 3.0 project still opens in 2.3.0. Some results and some agent calls differ
+              from 2.3, as listed under Changed from 2.3.
             </p>
           </div>
           <div class="news-cols">
             <div class="news-col reveal">
-              <h3>New modules and pages</h3>
-              <p class="note">LithoQuant 2.3.0, released 13 December 2026.</p>
+              <h3>New in 3.0</h3>
+              <p class="note">LithoQuant 3.0.0, released 18 December 2026.</p>
               <ul class="changes">
-                <li><strong>Machine Learning workspace</strong><span>Lithology on boosted trees, LightGBM and XGBoost, log reconstruction with P10 to P90 bands, electrofacies, core properties and ONNX models from the AI Lab, in the full edition.</span></li>
-                <li><strong>Sonic Saturation and Sonic Gas Indicator</strong><span>Water saturation from Vp-Vs with no resistivity, and gas sands from the travel time gradient.</span></li>
-                <li><strong>Multivariate Outliers</strong><span>Robust Mahalanobis distance, Isolation Forest or LOF, one rock type at a time.</span></li>
-                <li><strong>Geomechanics, remaining MEM stages</strong><span>Hoek-Brown, risk against mud weight, thermal and VTI stresses, weak bedding planes, the osmotic term and pressure decline analysis.</span></li>
-                <li><strong>Angle synthetics in the well tie</strong><span>Zoeppritz, Aki-Richards or Shuey, one wavelet per stack, and a Wavelet Manager that averages and rotates.</span></li>
-                <li><strong>The agent runs most of the program</strong><span>Import LAS, DLIS, CSV and Excel, build the MEM, run rock physics, tie wells and read the mud gas, each value confirmed with you.</span></li>
+                <li><strong>Saturation-height from capillary-pressure data</strong><span>Fit Brooks-Corey or the Thomeer model to plug data, with the lab Pc taken to reservoir conditions, and the published Skelt-Harrison function.</span></li>
+                <li><strong>Formation tests you can grade</strong><span>A Quality column (Good, Supercharged, Tight, Lost seal) keeps only good tests in the fit, gradients run on true vertical depth, and a new plot shows excess pressure.</span></li>
+                <li><strong>Formation temperature on TVD, with a Horner BHT correction</strong><span>The profile follows the well's survey, so a deviated well no longer overstates temperature.</span></li>
+                <li><strong>Target Sw in fluid substitution</strong><span>Leave part of the brine in place instead of filling every pore with the new fluid.</span></li>
+                <li><strong>Typed conductor and surface shoes</strong><span>Casing Design takes their depths from you and seats the pressure-driven strings below them, with a warning when a shoe will not hold the next section.</span></li>
+                <li><strong>Monte Carlo with Latin hypercube sampling</strong><span>Rank correlations, log errors, a convergence figure per result and zone results weighted by pore volume.</span></li>
+                <li><strong>Seismic well tie phase scan</strong><span>Scan the phase over a chosen range and plot the rotated wavelet and the scan result.</span></li>
               </ul>
             </div>
             <div class="news-col reveal" style="--d: 0.08s">
-              <h3>Reworked and faster</h3>
-              <p class="note">Also in 2.3.0.</p>
+              <h3>Changed from 2.3</h3>
+              <p class="note">The same input can give a different result in 3.0.</p>
               <ul class="changes">
-                <li><strong>Gas while drilling, as published</strong><span>Haworth and Pixler follow their papers, the gas is cleaned before it is classed, and the GOR follows Wright.</span></li>
-                <li><strong>Calculations in the background</strong><span>Long runs work in their own window while you keep using the rest of LithoQuant.</span></li>
-                <li><strong>Pick n on the Pickett plot</strong><span>A third handle on the Sw = 50 % line sets the saturation exponent.</span></li>
-                <li><strong>Projects with many wells</strong><span>The data tree stays quick at thousands of wells, and a three-step workflow replays over 1,000 wells in 23 seconds.</span></li>
-                <li><strong>Cleaner LAS round trips</strong><span>Curves without a unit keep their name, and exports carry the well's location and its own parameters.</span></li>
-                <li><strong>Two editions, two installers</strong><span>LithoQuant, and LithoQuant Full with Machine Learning and the AI agent. Either installs over the other.</span></li>
+                <li><strong>Fluid properties follow Batzle and Wang as published</strong><span>Gas and oil densities and moduli were corrected, and CO2 is no longer offered as a fluid, since the gas equations do not describe it.</span></li>
+                <li><strong>NMR defaults</strong><span>The clay-bound cut-off starts at 4 ms instead of 3 ms, results are for the effective system by default, SDR asks for its C, and a calibration with m or n outside 1 to 8 is refused.</span></li>
+                <li><strong>Net pay reads only the well's own zones</strong><span>Net Pay, Cut-off Sensitivity and their reports no longer use cuts made on other wells.</span></li>
+                <li><strong>Lithology class sets use the randomised APS score</strong><span>A very sure classifier no longer returns every class. Models saved before 3.0 keep the old score.</span></li>
+                <li><strong>Inputs read in their own units</strong><span>Geothermal gradients per 100 ft or per 100 m, fluid temperature, pressure and GOR in the project's units, and porosity in percent converted to a fraction.</span></li>
+                <li><strong>Agent calls written for 2.3 may need updating</strong><span>Some parameters were renamed or now have no default, and a KB that is not the well's is refused.</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="news-cols">
+            <div class="news-col reveal">
+              <h3>Fixed in 3.0.1</h3>
+              <p class="note">LithoQuant 3.0.1, released 18 December 2026.</p>
+              <ul class="changes">
+                <li><strong>The depth track moves with the logs</strong><span>It used to catch up after scrolling stopped. It now moves with the tracks on scroll, drag and zoom.</span></li>
+                <li><strong>Depth lines follow the zoom</strong><span>Heavy and medium lines sit at round depths for the interval shown, in round feet on a feet well, across the log view, Geomechanics, Rock Physics, the well tie and correlation.</span></li>
+                <li><strong>Number Spacing works</strong><span>It numbers the depth track and is saved with the project.</span></li>
               </ul>
             </div>
           </div>
