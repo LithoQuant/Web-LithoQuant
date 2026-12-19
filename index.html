@@ -26,7 +26,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "LithoQuant",
-        "softwareVersion": "3.0.1",
+        "softwareVersion": "3.1.0",
         "applicationCategory": "Scientific Software",
         "operatingSystem": "Windows, macOS, Linux",
         "description": "Desktop application for well log interpretation: petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent."
@@ -59,7 +59,7 @@
 
     <div class="lnav" id="lnav">
       <div class="wrap-wide lnav-inner">
-        <a class="lnav-title" href="#top">LithoQuant 3.0</a>
+        <a class="lnav-title" href="#top">LithoQuant 3.1</a>
         <div class="lnav-right">
           <ul class="lnav-links">
             <li><a href="#film">Film</a></li>
@@ -79,7 +79,7 @@
       <!-- Hero -->
       <section class="hero" id="top">
         <div class="wrap">
-          <span class="eyebrow reveal">New in 3.0</span>
+          <span class="eyebrow reveal">New in 3.1</span>
           <h1 class="display reveal" style="--d: 0.05s">LithoQuant</h1>
           <p class="lede reveal" style="--d: 0.12s">
             From raw logs to a decision. Petrophysics, rock physics, seismic well ties and
@@ -105,7 +105,7 @@
       <section class="highlights" aria-labelledby="hl-title">
         <div class="wrap-wide highlights-head">
           <h2 class="headline" id="hl-title">Get the highlights.</h2>
-          <a class="more" href="#new">See what's new in 3.0</a>
+          <a class="more" href="#new">See what's new in 3.1</a>
         </div>
         <div class="rail" id="rail" tabindex="0" aria-label="Highlights, scroll sideways">
           <article class="card">
@@ -606,9 +606,9 @@
             <p class="lede reveal" style="--d: 0.08s">
               LithoQuant comes with an agent server that lets any AI assistant supporting the
               Model Context Protocol open your projects and run the same calculations you do,
-              <strong>including a model running offline on your own computer</strong>. In 2.3 it
-              reaches most of the program: importing wells, the petrophysics pages, the MEM,
-              rock physics, well ties and the mud gas window.
+              <strong>including a model running offline on your own computer</strong>. It reaches
+              most of the program: importing wells, the petrophysics pages, the MEM, rock physics,
+              well ties, the mud gas window and, new in 3.1, the Reservoir Database.
             </p>
           </div>
 
@@ -687,12 +687,35 @@
       <section class="section" id="new" aria-labelledby="new-title">
         <div class="wrap">
           <div class="head-block">
-            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 3.0.</h2>
+            <h2 class="headline reveal" id="new-title">What's new in LithoQuant 3.1.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              Version 3.0.1 shipped on 18 December 2026. Projects saved by 2.3.0 open unchanged,
-              and a 3.0 project still opens in 2.3.0. Some results and some agent calls differ
-              from 2.3, as listed under Changed from 2.3.
+              Version 3.1.0 shipped on 19 December 2026. Agent calls that worked in 3.0.1 give the
+              same result, and a 3.1 project still opens in 3.0.1. Coming from 2.3, read the
+              3.0 lists below as well: some results and some agent calls differ from 2.3.
             </p>
+          </div>
+          <div class="news-cols">
+            <div class="news-col reveal">
+              <h3>New in 3.1</h3>
+              <p class="note">LithoQuant 3.1.0, released 19 December 2026.</p>
+              <ul class="changes">
+                <li><strong>Apply to Zone on Clay Volume and Thomas-Stieber</strong><span>Run on one interval and keep the rest of the curve, or give every zone its own clean, clay and crossplot points, sand and shale porosities and net-sand cut-off.</span></li>
+                <li><strong>A free-water level per zone in Saturation-Height</strong><span>Each compartment gets its own free-water level, brine and hydrocarbon density and model parameters.</span></li>
+                <li><strong>The agent reads the Reservoir Database</strong><span>Search records, get the Explore statistics (P10, P50, P90 per group) and rank analogs against a prospect, without changing anything.</span></li>
+                <li><strong>An agent server for small models</strong><span>The core tool set describes 22 tools in about 4,500 tokens instead of 44,000, and the agent finds and runs any other tool on demand, with the same licence check and confirmation.</span></li>
+                <li><strong>The agent takes the pages' zone scope</strong><span>Clay volume, Thomas-Stieber and saturation-height calls accept an interval, a zone set and per-zone parameters, as the pages do.</span></li>
+              </ul>
+            </div>
+            <div class="news-col reveal" style="--d: 0.08s">
+              <h3>Fixed in 3.1</h3>
+              <p class="note">Also in 3.1.0.</p>
+              <ul class="changes">
+                <li><strong>Laptop screens</strong><span>At 1366 px, table headers and input columns on the zone grids, Formation Test Interpretation and Log Blocking are no longer cut.</span></li>
+                <li><strong>Clearer refusals</strong><span>Formation tests, the capillary-pressure fit and the MFM-RPT Send say what failed and why, with technical detail behind Details.</span></li>
+                <li><strong>Older runs replay in full</strong><span>A zone's shale porosity in Effective Porosity is kept when a run or workflow from before 3.0 is replayed.</span></li>
+                <li><strong>Choices in any case</strong><span>The agent takes "sandstone" for Sandstone when only one choice matches. A misspelt choice is still refused.</span></li>
+              </ul>
+            </div>
           </div>
           <div class="news-cols">
             <div class="news-col reveal">
@@ -718,17 +741,6 @@
                 <li><strong>Lithology class sets use the randomised APS score</strong><span>A very sure classifier no longer returns every class. Models saved before 3.0 keep the old score.</span></li>
                 <li><strong>Inputs read in their own units</strong><span>Geothermal gradients per 100 ft or per 100 m, fluid temperature, pressure and GOR in the project's units, and porosity in percent converted to a fraction.</span></li>
                 <li><strong>Agent calls written for 2.3 may need updating</strong><span>Some parameters were renamed or now have no default, and a KB that is not the well's is refused.</span></li>
-              </ul>
-            </div>
-          </div>
-          <div class="news-cols">
-            <div class="news-col reveal">
-              <h3>Fixed in 3.0.1</h3>
-              <p class="note">LithoQuant 3.0.1, released 18 December 2026.</p>
-              <ul class="changes">
-                <li><strong>The depth track moves with the logs</strong><span>It used to catch up after scrolling stopped. It now moves with the tracks on scroll, drag and zoom.</span></li>
-                <li><strong>Depth lines follow the zoom</strong><span>Heavy and medium lines sit at round depths for the interval shown, in round feet on a feet well, across the log view, Geomechanics, Rock Physics, the well tie and correlation.</span></li>
-                <li><strong>Number Spacing works</strong><span>It numbers the depth track and is saved with the project.</span></li>
               </ul>
             </div>
           </div>
