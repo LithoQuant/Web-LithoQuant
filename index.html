@@ -26,7 +26,7 @@
         "@context": "https://schema.org",
         "@type": "SoftwareApplication",
         "name": "LithoQuant",
-        "softwareVersion": "3.1.0",
+        "softwareVersion": "3.1.1",
         "applicationCategory": "Scientific Software",
         "operatingSystem": "Windows, macOS, Linux",
         "description": "Desktop application for well log interpretation: petrophysics, rock physics, seismic well ties, geomechanics, machine learning and an AI agent."
@@ -156,8 +156,8 @@
           </article>
           <article class="card">
             <p class="card-copy">
-              <strong>An AI agent that asks before it stores.</strong> It now runs most of the
-              program, from importing wells to the MEM, and shows every value before your yes.
+              <strong>An AI agent that asks before it stores.</strong> It works in every
+              discipline, from importing wells to the MEM, and shows every value before your yes.
             </p>
             <div class="card-media"><img src="assets/images/app/agent-pick.jpg" alt="The AI agent's GR clean and shale lines on a histogram in the LithoQuant window" loading="lazy" /></div>
           </article>
@@ -594,6 +594,10 @@
               <p>Write each log's contribution as a curve. At every depth the contributions add up to the prediction.</p>
             </div>
           </div>
+          <p class="note reveal" style="margin-top: 34px">
+            <strong>Works with Dataiku.</strong> Export a lithology classifier as an MLflow model, the format
+            Dataiku DSS imports as a Saved Model.
+          </p>
         </div>
       </section>
 
@@ -604,11 +608,12 @@
             <span class="eyebrow reveal">AI agent</span>
             <h2 class="headline reveal" id="agent-title">Ask in plain words. Confirm every value.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              LithoQuant comes with an agent server that lets any AI assistant supporting the
-              Model Context Protocol open your projects and run the same calculations you do,
-              <strong>including a model running offline on your own computer</strong>. It reaches
-              most of the program: importing wells, the petrophysics pages, the MEM, rock physics,
-              well ties, the mud gas window and, new in 3.1, the Reservoir Database.
+              Run LithoQuant with your favourite LLM: <strong>ChatGPT, Claude, Grok, DeepSeek or a
+              model running offline on your own computer</strong>. Through any app that supports the
+              Model Context Protocol, it opens your projects and runs the same calculations you do.
+              It works in every discipline: importing wells, petrophysics, the MEM, rock physics,
+              well ties, mud gas, image logs, multi-well correlation, machine learning and, new in
+              3.1, the Reservoir Database.
             </p>
           </div>
 
@@ -676,8 +681,8 @@
               <p>Every value is shown first, defaults included, with the input curves and every zone's top and base.</p>
             </div>
             <div class="promise reveal" style="--d: 0.12s">
-              <h3>Everything stays on your computer.</h3>
-              <p>The agent reads only the folders you list and talks to the window through a local link you switch on.</p>
+              <h3>You choose where your data goes.</h3>
+              <p>The agent reads only the folders you list. With an offline model, everything stays on your computer. With a cloud model, what the agent reads is sent to that provider.</p>
             </div>
           </div>
         </div>
@@ -689,15 +694,38 @@
           <div class="head-block">
             <h2 class="headline reveal" id="new-title">What's new in LithoQuant 3.1.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              Version 3.1.0 shipped on 19 December 2026. Agent calls that worked in 3.0.1 give the
-              same result, and a 3.1 project still opens in 3.0.1. Coming from 2.3, read the
+              Version 3.1.1 shipped on [release date]. It makes the windows lighter and the agent's
+              answers clearer; no module, page or calculation was added or removed, and the project
+              format is unchanged. A 3.1 project still opens in 3.0.1. Coming from 2.3, read the
               3.0 lists below as well: some results and some agent calls differ from 2.3.
             </p>
+          </div>
+          <!-- 3.1.1 draft: replace [release date] here, in the paragraph above and in news.html -->
+          <div class="news-cols">
+            <div class="news-col reveal">
+              <h3>Changed in 3.1.1</h3>
+              <p class="note">LithoQuant 3.1.1, released [release date].</p>
+              <ul class="changes">
+                <li><strong>A light window header</strong><span>The main window and the module windows have a plain, light header in place of the dark blue one. The ribbon, the pages and the plots are unchanged.</span></li>
+                <li><strong>Ticks on the Geomechanics workflow</strong><span>A step has a tick while its result is up to date. Editing a value takes the tick off that step and off the steps that use its result.</span></li>
+                <li><strong>Recompute applies every page</strong><span>In Geomechanics, Recompute now uses the edited values of every page. Before, a value typed without that page's Apply was left out.</span></li>
+                <li><strong>One row of commands in Multi-Well Correlation</strong><span>Commands are grouped by task: View, Tops, Correlate and Paint. Only the chosen task is shown, and its mouse tool is switched off when you leave it.</span></li>
+              </ul>
+            </div>
+            <div class="news-col reveal" style="--d: 0.08s">
+              <h3>The agent in 3.1.1</h3>
+              <p class="note">Also in 3.1.1.</p>
+              <ul class="changes">
+                <li><strong>Refusals that say what to do next</strong><span>An unknown parameter is answered with the nearest ones, a missing one with its meaning and unit, and an out-of-date proposal with the tool to call again.</span></li>
+                <li><strong>Shorter answers for small models</strong><span>With the core tool set, the list of operations takes under 7,000 characters instead of 29,000, and an operation's description is less than half the size.</span></li>
+                <li><strong>Transit times checked against the log's unit</strong><span>Sonic porosity and the secondary porosity index refuse a matrix or water transit time given in the other unit than the DT log, and give the same value in the log's unit.</span></li>
+              </ul>
+            </div>
           </div>
           <div class="news-cols">
             <div class="news-col reveal">
               <h3>New in 3.1</h3>
-              <p class="note">LithoQuant 3.1.0, released 19 December 2026.</p>
+              <p class="note">LithoQuant 3.1.0, released 21 December 2026.</p>
               <ul class="changes">
                 <li><strong>Apply to Zone on Clay Volume and Thomas-Stieber</strong><span>Run on one interval and keep the rest of the curve, or give every zone its own clean, clay and crossplot points, sand and shale porosities and net-sand cut-off.</span></li>
                 <li><strong>A free-water level per zone in Saturation-Height</strong><span>Each compartment gets its own free-water level, brine and hydrocarbon density and model parameters.</span></li>

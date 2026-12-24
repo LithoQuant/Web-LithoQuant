@@ -46,18 +46,29 @@
 
       <section class="section-tight bg-2">
         <div class="wrap-wide">
-          <article class="story-feature reveal">
-            <div class="story-media"><img src="assets/images/app/reservoir-db.jpg" alt="Reservoir Database Explore page comparing Vsh, porosity, saturation and permeability by play, with the wells on a map" /></div>
+          <!-- 3.1.1 draft: replace [release date]. No image yet, because there is no screenshot of the new header yet.
+               When a new one is ready, add a story-media block before story-body and remove the inline style. -->
+          <article class="story-feature reveal" style="grid-template-columns: 1fr">
             <div class="story-body">
               <span class="story-kicker">Release</span>
-              <h2>LithoQuant 3.1.0: Apply to Zone, a free-water level per zone and an agent that reads the Reservoir Database</h2>
-              <p>Clay Volume and Thomas-Stieber now run on a single interval or zone by zone, each zone with its own end points, and Saturation-Height gives every compartment its own free-water level. The agent takes the same scope, reads the Reservoir Database (search, statistics and analogs), and a core tool set lets assistants on a small model work with a tenth of the tool descriptions.</p>
-              <p>Fixes make the zone grids and Formation Test Interpretation fit a 1366 px screen and explain refused inputs. Agent calls that worked in 3.0.1 give the same result, and projects open both ways between 3.0.1 and 3.1.0.</p>
+              <h2>LithoQuant 3.1.1: a lighter header, workflow ticks and a simpler Multi-Well window</h2>
+              <p>The main window and the module windows have a plain, light header. In Geomechanics, a workflow step has a tick while its result is up to date, and Recompute applies the edited values of every page. Multi-Well Correlation groups its commands by task (View, Tops, Correlate and Paint) on one row in place of three.</p>
+              <p>The agent's refusals now say what to do next, its core tool set gives shorter answers to small models, and it refuses a sonic porosity run when a transit time is in the other unit than the log. No module, page or calculation was added or removed, and the project format is unchanged.</p>
               <p><a class="more" href="index.html#new">See what's new</a></p>
-              <span class="story-date">19 December 2026</span>
+              <span class="story-date">[release date]</span>
             </div>
           </article>
           <div class="stories">
+            <article class="story reveal">
+              <div class="story-media"><img src="assets/images/app/reservoir-db.jpg" alt="Reservoir Database Explore page comparing Vsh, porosity, saturation and permeability by play, with the wells on a map" loading="lazy" /></div>
+              <div class="story-body">
+                <span class="story-kicker">Release</span>
+                <h3>LithoQuant 3.1.0: Apply to Zone, a free-water level per zone and an agent that reads the Reservoir Database</h3>
+                <p>Clay Volume and Thomas-Stieber now run on a single interval or zone by zone, each zone with its own end points, and Saturation-Height gives every compartment its own free-water level. The agent takes the same scope, reads the Reservoir Database (search, statistics and analogs), and a core tool set lets assistants on a small model work with a tenth of the tool descriptions.</p>
+                <p>Fixes make the zone grids and Formation Test Interpretation fit a 1366 px screen and explain refused inputs. Agent calls that worked in 3.0.1 give the same result, and projects open both ways between 3.0.1 and 3.1.0.</p>
+                <span class="story-date">21 December 2026</span>
+              </div>
+            </article>
             <article class="story reveal">
               <div class="story-media"><img src="assets/images/app/hero.jpg" alt="LithoQuant main window with a well's logs, interpretation tracks and depth track" loading="lazy" /></div>
               <div class="story-body">
