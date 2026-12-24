@@ -95,7 +95,7 @@
             src="assets/images/app/hero.jpg"
             width="2400"
             height="1357"
-            alt="LithoQuant 2.3.0 main window: the 62-TpX-11 well with gamma ray, resistivity, density and neutron, pay flags, clay volume, porosity, two water saturation models and permeability across the Sand A interval, with the Inspector showing PHIE statistics"
+            alt="LithoQuant 3.1.1 main window: the 62-TpX-11 well with gamma ray, resistivity, density and neutron, pay flags, clay volume, porosity, two water saturation models and permeability across the Sand A interval, with the Inspector showing PHIE statistics"
             fetchpriority="high"
           />
         </figure>
@@ -200,7 +200,7 @@
           </button>
         </div>
         <p class="note center wrap" style="margin-top: 18px">
-          Recorded in LithoQuant 2.3.0 on the public Teapot Dome well 62-TpX-11.
+          Recorded in LithoQuant 3.1.1 on the public Teapot Dome well 62-TpX-11.
         </p>
       </section>
 
@@ -634,7 +634,7 @@
             </button>
           </div>
           <p class="note center" style="margin-top: 18px">
-            A real session, recorded in LithoQuant 2.3.0: the shale line picked on the GR histogram, then the
+            A real session, recorded in LithoQuant 3.1.1: the shale line picked on the GR histogram, then the
             shale point on the neutron-density crossplot. The agent calls LithoQuant's MCP tools and the window
             answers through the local link. Conversation on the left, the LithoQuant window on the right.
           </p>
@@ -668,7 +668,7 @@
           </div>
           <p class="note center" style="margin-top: 22px">
             Example conversations. The values and the two windows come from real runs on the
-            demo wells in LithoQuant 2.3.0.
+            demo wells in LithoQuant 3.1.1.
           </p>
 
           <div class="promises">
@@ -694,18 +694,19 @@
           <div class="head-block">
             <h2 class="headline reveal" id="new-title">What's new in LithoQuant 3.1.</h2>
             <p class="lede reveal" style="--d: 0.08s">
-              Version 3.1.1 shipped on [release date]. It makes the windows lighter and the agent's
-              answers clearer; no module, page or calculation was added or removed, and the project
-              format is unchanged. A 3.1 project still opens in 3.0.1. Coming from 2.3, read the
+              Version 3.1.1 shipped on 24 December 2026. It makes the windows lighter and the agent's
+              answers clearer. <strong>One result changes: the sand rate and sand volume of Sand
+              Production, which should be run again.</strong> No module or page was added or removed,
+              and a 3.1 project still opens in 3.0.1. Coming from 2.3, read the
               3.0 lists below as well: some results and some agent calls differ from 2.3.
             </p>
           </div>
-          <!-- 3.1.1 draft: replace [release date] here, in the paragraph above and in news.html -->
           <div class="news-cols">
             <div class="news-col reveal">
               <h3>Changed in 3.1.1</h3>
-              <p class="note">LithoQuant 3.1.1, released [release date].</p>
+              <p class="note">LithoQuant 3.1.1, released 24 December 2026.</p>
               <ul class="changes">
+                <li><strong>Sand Production: run the transient again</strong><span>The sand rate and cumulative sand volume were wrong up to 3.1.0: they followed the time step, not the drawdown. Do not use earlier volumes. They now come from the erosion law of Papamichos and others (2001), which needs the rock's sand production coefficient; without it the run gives the flow and no sand volume. The critical BHP, critical drawdown and sand-free rate are unchanged.</span></li>
                 <li><strong>A light window header</strong><span>The main window and the module windows have a plain, light header in place of the dark blue one. The ribbon, the pages and the plots are unchanged.</span></li>
                 <li><strong>Ticks on the Geomechanics workflow</strong><span>A step has a tick while its result is up to date. Editing a value takes the tick off that step and off the steps that use its result.</span></li>
                 <li><strong>Recompute applies every page</strong><span>In Geomechanics, Recompute now uses the edited values of every page. Before, a value typed without that page's Apply was left out.</span></li>
@@ -882,7 +883,7 @@
     <footer class="footer">
       <div class="wrap-wide">
         <p class="footer-note">
-          Screenshots and films were captured from LithoQuant 2.3.0, on demo wells, the public
+          Screenshots and films were captured from LithoQuant 3.1.1, on demo wells, the public
           Teapot Dome well 62-TpX-11 and a field well whose name is withheld.
         </p>
         <div class="footer-cols">

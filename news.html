@@ -46,16 +46,16 @@
 
       <section class="section-tight bg-2">
         <div class="wrap-wide">
-          <!-- 3.1.1 draft: replace [release date]. No image yet, because there is no screenshot of the new header yet.
-               When a new one is ready, add a story-media block before story-body and remove the inline style. -->
-          <article class="story-feature reveal" style="grid-template-columns: 1fr">
+          <article class="story-feature reveal">
+            <div class="story-media"><img src="assets/images/app/slides/geo/mem-composite.jpg" style="object-position: left top" alt="Geomechanics window in LithoQuant 3.1.1 with the light header, a tick on each computed workflow step and the MEM composite log" /></div>
             <div class="story-body">
               <span class="story-kicker">Release</span>
               <h2>LithoQuant 3.1.1: a lighter header, workflow ticks and a simpler Multi-Well window</h2>
               <p>The main window and the module windows have a plain, light header. In Geomechanics, a workflow step has a tick while its result is up to date, and Recompute applies the edited values of every page. Multi-Well Correlation groups its commands by task (View, Tops, Correlate and Paint) on one row in place of three.</p>
-              <p>The agent's refusals now say what to do next, its core tool set gives shorter answers to small models, and it refuses a sonic porosity run when a transit time is in the other unit than the log. No module, page or calculation was added or removed, and the project format is unchanged.</p>
+              <p>The agent's refusals now say what to do next, its core tool set gives shorter answers to small models, and it refuses a sonic porosity run when a transit time is in the other unit than the log. No module or page was added or removed, and the project format is unchanged.</p>
+              <p><strong>If you use Sand Production, run the transient again.</strong> Up to 3.1.0 the sand rate and the cumulative sand volume were wrong, in the window and through the agent: they followed the time step, not the drawdown. Volumes from earlier versions should not be used. They now come from the erosion law of Papamichos and others (2001), which needs the rock's sand production coefficient; without it the run gives the flow and no sand volume. The critical BHP, critical drawdown and sand-free rate are unchanged.</p>
               <p><a class="more" href="index.html#new">See what's new</a></p>
-              <span class="story-date">[release date]</span>
+              <span class="story-date">24 December 2026</span>
             </div>
           </article>
           <div class="stories">
@@ -99,7 +99,7 @@
               </div>
             </article>
             <article class="story reveal">
-              <div class="story-media"><img src="assets/images/app/pickett.jpg" alt="Pickett plot page in LithoQuant 2.2" loading="lazy" /></div>
+              <div class="story-media"><img src="assets/images/app/pickett.jpg" alt="Pickett plot page" loading="lazy" /></div>
               <div class="story-body">
                 <span class="story-kicker">Release</span>
                 <h3>LithoQuant 2.2.1 and 2.2.2: a calmer first use</h3>

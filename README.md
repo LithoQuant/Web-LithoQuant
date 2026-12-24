@@ -11,7 +11,7 @@ full-width screenshots from the current release, two short films, and plain sect
 petrophysics, geomechanics, rock physics and seismic, machine learning, the AI agent,
 what's new, and editions.
 
-![LithoQuant 2.3.0 main window](assets/images/app/hero.jpg)
+![LithoQuant 3.1.1 main window](assets/images/app/hero.jpg)
 
 ## Preview
 
@@ -59,10 +59,10 @@ Everything in `assets/images/app/` comes from the application itself, not from m
 |---|---|
 | `hero.jpg`, `film.mp4`, `film-poster.jpg` | `scripts/capture/shoot_main.py`: the Teapot Dome well 62-TpX-11 project opened in the current build |
 | `agent-film.mp4`, `agent-film-poster.jpg` | `scripts/capture/record_agent_film.py` then `render_agent_film.py`: a real AI agent session on the WELLGOOD-1 demo well (GR shale lines, then the neutron-density shale point), the agent calling LithoQuant's MCP tools in a thread while the window answers over the live link |
-| `slides/geo`, `slides/rp`, `slides/tie` | the Geomechanics, Rock Physics and well tie capture scripts in the marketing folder, run on the current build through `scripts/capture/run_marketing_capture.py` (it answers the project unit question); Image Log, Model to Logs, Facies Probability, EEI and the synthetic seismogram come from the user manual figures |
+| `slides/geo`, `slides/rp`, `slides/tie` | the user manual figures of the same pages (`docs/user_manual/images/` in the LithoQuant repository); `slides/tie/tie-window.jpg` is the first picture of `shoot_tie_manual.py` in the marketing folder, with the QC tracks on |
 | `slides/gas` | `scripts/capture/shoot_gwd.py`: every page of the GWD window on a field well's mud gas record (`GASFILE`, the well renamed WELL-A), with two zones of interest set on the richest gas. Normalised Gas, Recycled Gas and Drilling Energy stay empty on this well (no flow, ROP or inlet channels), so they are not on the site |
 | `agent-pick.jpg`, `agent-confirm.jpg` | the user manual's agent pick script, re-run on the current build |
-| `pickett.jpg` | `scripts/capture/shoot_pickett.py`: the Pickett page on WELLGOOD-1 with the Rw, m and n handles |
+| `pickett.jpg` | the user manual figure (`petro/14_pickett.jpg`); `scripts/capture/shoot_pickett.py` takes the same page on its own |
 | the other screenshots | the user manual figures (`docs/user_manual/images/` in the LithoQuant repository), captured from the current UI |
 
 When the UI changes, re-run the scripts. They need the LithoQuant repository and the
@@ -70,7 +70,7 @@ marketing data folder at the paths written at the top of each script, and `xvfb-
 
 ```bash
 # main window still and the depth-zoom film (frames to $FRAMES, then encode with ffmpeg)
-OUT=shots FRAMES=frames PTX=/path/to/Teapot_62-TpX-11.ptx WW=1600 WH=900 \
+OUT=shots FRAMES=frames PTX=/path/to/Teapot_62-TpX-11.ptx WW=2400 WH=1357 \
   xvfb-run -a -s "-screen 0 3840x2160x24" python scripts/capture/shoot_main.py
 ffmpeg -framerate 30 -i frames/f%04d.png -vf "scale=1600:-2,format=yuv420p" \
   -c:v libx264 -crf 22 -movflags +faststart assets/images/app/film.mp4
