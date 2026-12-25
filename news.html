@@ -47,18 +47,30 @@
       <section class="section-tight bg-2">
         <div class="wrap-wide">
           <article class="story-feature reveal">
-            <div class="story-media"><img src="assets/images/app/slides/geo/mem-composite.jpg" style="object-position: left top" alt="Geomechanics window in LithoQuant 3.1.1 with the light header, a tick on each computed workflow step and the MEM composite log" /></div>
+            <div class="story-media"><img src="assets/images/app/slides/rp/rpt.jpg" style="object-position: left top" alt="Rock Physics Template page with the log cloud of three wells and the model lines on an AI against Vp/Vs crossplot" /></div>
             <div class="story-body">
               <span class="story-kicker">Release</span>
-              <h2>LithoQuant 3.1.1: a lighter header, workflow ticks and a simpler Multi-Well window</h2>
-              <p>The main window and the module windows have a plain, light header. In Geomechanics, a workflow step has a tick while its result is up to date, and Recompute applies the edited values of every page. Multi-Well Correlation groups its commands by task (View, Tops, Correlate and Paint) on one row in place of three.</p>
-              <p>The agent's refusals now say what to do next, its core tool set gives shorter answers to small models, and it refuses a sonic porosity run when a transit time is in the other unit than the log. No module or page was added or removed, and the project format is unchanged.</p>
-              <p><strong>If you use Sand Production, run the transient again.</strong> Up to 3.1.0 the sand rate and the cumulative sand volume were wrong, in the window and through the agent: they followed the time step, not the drawdown. Volumes from earlier versions should not be used. They now come from the erosion law of Papamichos and others (2001), which needs the rock's sand production coefficient; without it the run gives the flow and no sand volume. The critical BHP, critical drawdown and sand-free rate are unchanged.</p>
+              <h2>LithoQuant 3.2.0: an agent that reaches nearly every page</h2>
+              <p>The agent now runs every page of the Rock Physics window, ties wells in a batch, sets up log plots, runs the Geomechanics analyses on a saved model and draws histograms and crossplots with the numbers behind them. With the window link on, it also fills in and runs the pages you have open, after you agree to the list of changes.</p>
+              <p>For anything else it can write Python code. LithoQuant shows you the whole code each time and runs it only after you click Run the code. Such code can reach your files and the network, so read it first.</p>
+              <p><strong>Three fixes can change earlier work.</strong> Composite wells joined from files in metres and in feet were not converted to one depth unit: import them again. The Geomechanics tornado chart could rank and name parameters wrongly: run it again. Applying an analysis template replaced PHIE, SW, PHIT and Vsh without asking; results now take new names.</p>
+              <p>No agent tool was removed, no default changed, and the project format is the same as in 3.1.1.</p>
               <p><a class="more" href="index.html#new">See what's new</a></p>
-              <span class="story-date">24 December 2026</span>
+              <span class="story-date">25 December 2026</span>
             </div>
           </article>
           <div class="stories">
+            <article class="story reveal">
+              <div class="story-media"><img src="assets/images/app/slides/geo/mem-composite.jpg" style="object-position: left top" alt="Geomechanics window in LithoQuant 3.1.1 with the light header, a tick on each computed workflow step and the MEM composite log" loading="lazy" /></div>
+              <div class="story-body">
+                <span class="story-kicker">Release</span>
+                <h3>LithoQuant 3.1.1: a lighter header, workflow ticks and a simpler Multi-Well window</h3>
+                <p>The main window and the module windows have a plain, light header. In Geomechanics, a workflow step has a tick while its result is up to date, and Recompute applies the edited values of every page. Multi-Well Correlation groups its commands by task (View, Tops, Correlate and Paint) on one row in place of three.</p>
+                <p>The agent's refusals now say what to do next, its core tool set gives shorter answers to small models, and it refuses a sonic porosity run when a transit time is in the other unit than the log. No module or page was added or removed, and the project format is unchanged.</p>
+                <p><strong>If you use Sand Production, run the transient again.</strong> Up to 3.1.0 the sand rate and the cumulative sand volume were wrong, in the window and through the agent: they followed the time step, not the drawdown. Volumes from earlier versions should not be used. They now come from the erosion law of Papamichos and others (2001), which needs the rock's sand production coefficient; without it the run gives the flow and no sand volume. The critical BHP, critical drawdown and sand-free rate are unchanged.</p>
+                <span class="story-date">24 December 2026</span>
+              </div>
+            </article>
             <article class="story reveal">
               <div class="story-media"><img src="assets/images/app/reservoir-db.jpg" alt="Reservoir Database Explore page comparing Vsh, porosity, saturation and permeability by play, with the wells on a map" loading="lazy" /></div>
               <div class="story-body">
